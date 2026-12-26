@@ -1,0 +1,54 @@
+name: Auto Sync BharatInfra Feed
+
+on:
+  schedule:
+    # Runs automatically every day at 08:00 AM IST (02:30 UTC)
+    - cron: '30 2 * * *'
+  workflow_dispatch: # Lets you click "Run workflow" manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python (on GitHub servers, not your PC)
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate feed, remove completed projects & refresh timestamp
+        run: |
+          python - <<'EOF'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          path = Path("projects_feed.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+
+          projects = data.get("projects", [])
+          active = [
+              p for p in projects
+              if str(p.get("stage", "")).upper() != "COMPLETED"
+          ]
+
+          data["activeOnly"] = True
+          data["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          data["projects"] = active
+
+          path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+          print(f"Synced {len(active)} active projects (dropped {len(projects) - len(active)} completed).")
+          EOF
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects_feed.json
+          git diff --cached --quiet || git commit -m "chore: auto-sync active projects_feed.json"
+          git push
