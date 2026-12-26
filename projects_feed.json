@@ -1,0 +1,3459 @@
+{
+  "schemaVersion": "2.3",
+  "updatedAt": "2026-12-24",
+  "activeOnly": true,
+  "projects": [
+    {
+      "id": "TUN-2026-001",
+      "title": "Zojila Single-Tube Bi-Directional Tunnel & Z-Morh Approach",
+      "assetClass": "TUNNEL",
+      "authority": "NHIDCL",
+      "state": "Jammu & Kashmir / Ladakh",
+      "highway": "NH-1",
+      "lengthKm": 30.18,
+      "civilCostCr": 6809.69,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 70,
+      "contractor": "Megha Engineering & Infrastructures Ltd (MEIL)",
+      "dprConsultant": "SMEC (Design & Avalanche Protection)",
+      "supervisionConsultant": "ICT Pvt. Ltd. - AIAPL JV LLP (AE)",
+      "tenderId": "NHIDCL/JK/NH1/ZOJILA",
+      "targetDate": "Feb 2028",
+      "lat": 34.281,
+      "lng": 75.471,
+      "updatedAt": "2026-12-10",
+      "notes": "13.153 km main tunnel at 11,578 ft. Breakthrough achieved June 9, 2026; ~70% complete; separate 2nd tube 13.14 km DPR tendered.",
+      "history": [
+        {
+          "date": "2026-06-09",
+          "event": "Historic tunnel breakthrough achieved under Zoji La pass; public opening targeted Feb 2028."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-002",
+      "title": "Gohpur-Numaligarh Underwater Road-cum-Rail Twin Tunnel (Brahmaputra)",
+      "assetClass": "TUNNEL",
+      "authority": "NHIDCL",
+      "state": "Assam",
+      "highway": "NH-15 / NH-715",
+      "lengthKm": 33.77,
+      "civilCostCr": 18662.02,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Technical Bids Opened (Nov 10, 2026)",
+      "dprConsultant": "NHIDCL / MoRTH DPR Division",
+      "supervisionConsultant": "To be appointed",
+      "tenderId": "2026_NHIDC_924253_1",
+      "targetDate": "1,826 days post-AD",
+      "lat": 26.745,
+      "lng": 93.635,
+      "updatedAt": "2026-11-15",
+      "notes": "India's first underwater road-cum-rail TBM tunnel (15.79 km twin tube). Civil cost Rs 11,982.36 Cr; CCEA approved Feb 14, 2026.",
+      "history": [
+        {
+          "date": "2026-02-14",
+          "event": "CCEA approved Rs 18,662.02 Cr capital cost."
+        },
+        {
+          "date": "2026-11-10",
+          "event": "Technical bids opened for 1,826-day EPC build."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-003",
+      "title": "Thane-Borivali Underground Twin-Tube Road Tunnel (Under SGNP)",
+      "assetClass": "TUNNEL",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "Urban Twin Tunnel",
+      "lengthKm": 11.84,
+      "civilCostCr": 18838.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 13.73,
+      "contractor": "Megha Engineering & Infrastructures Ltd (MEIL)",
+      "dprConsultant": "MMRDA Engineering / Tender Design",
+      "supervisionConsultant": "Hill International - Tata Consulting Engineers (Hill-TATA JV)",
+      "tenderId": "MMRDA-TBTT-PKG1-2",
+      "targetDate": "Dec 2028 / 2029",
+      "lat": 19.229,
+      "lng": 72.912,
+      "updatedAt": "2026-12-04",
+      "notes": "10.25 km twin TBM tunnels (11.84 m dia) + 1.59 km connectors. TBMs Nayak & Arjuna boring from Thane; crossed 1 km tunneling milestone Dec 4, 2026.",
+      "history": [
+        {
+          "date": "2026-08-13",
+          "event": "TBM-02 Arjuna launched from Thane shaft; MMRDA reported 13.73% physical progress."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Crossed 1 km tunneling milestone; TBM-03 ready for Borivali shaft."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-004",
+      "title": "Orange Gate (Eastern Freeway) to Marine Drive Twin Road Tunnel",
+      "assetClass": "TUNNEL",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "South Mumbai Tunnel",
+      "lengthKm": 9.96,
+      "civilCostCr": 8056.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 33.27,
+      "contractor": "Larsen & Toubro (L&T Heavy Civil)",
+      "dprConsultant": "PADECO Co. Ltd.",
+      "supervisionConsultant": "Hill International - Tata Consulting Engineers (TCE JV)",
+      "tenderId": "MMRDA-OGMD-TBM",
+      "targetDate": "June-Dec 2028",
+      "lat": 18.952,
+      "lng": 72.831,
+      "updatedAt": "2026-10-19",
+      "notes": "~7 km twin TBM tubes beneath Metro Line 3 & railways (12-52 m depth). Crossed 1,000 m southbound mining & 526 lining rings in Oct 2026.",
+      "history": [
+        {
+          "date": "2026-09-30",
+          "event": "MMRDA reported 33.27% physical progress and 27.04% financial progress; >1 km excavated."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-005",
+      "title": "Goregaon-Mulund Link Road (GMLR) Twin Tunnel under SGNP",
+      "assetClass": "TUNNEL",
+      "authority": "BMC",
+      "state": "Maharashtra",
+      "highway": "GMLR Corridor",
+      "lengthKm": 12.2,
+      "civilCostCr": 14000.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "J. Kumar Infraprojects - NCC Ltd (JV)",
+      "dprConsultant": "Grupo TYPSA (Tunnel Design/Consultancy)",
+      "supervisionConsultant": "BMC Bridges / PMC",
+      "tenderId": "BMC/BRIDGES/GMLR/TUNNEL",
+      "targetDate": "Feb 2029",
+      "lat": 19.168,
+      "lng": 72.905,
+      "updatedAt": "2026-11-10",
+      "notes": "4.7 km twin TBM tunnels (Rs 6,300 Cr tunnel contract within ~Rs 14,000 Cr GMLR program). Both TBMs boring since Aug 17 & Nov 7, 2026 (overall % unpublished).",
+      "history": [
+        {
+          "date": "2026-11-07",
+          "event": "Second TBM launched; both tunnel boring machines actively excavating beneath SGNP."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-006",
+      "title": "Mumbai Patal Lok Integrated Underground Road Tunnel Network",
+      "assetClass": "TUNNEL",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "BWSL-BKC-Airport-EEH",
+      "lengthKm": 61.74,
+      "civilCostCr": 53928.2,
+      "mode": "TBD",
+      "stage": "CONCEPTUAL_APPROVED",
+      "progressPct": null,
+      "contractor": "Pending Tendering",
+      "dprConsultant": "General Consultant Appointment Pending",
+      "supervisionConsultant": "TBD",
+      "tenderId": "MMRDA-PATALLOK-2026",
+      "targetDate": "TBD",
+      "lat": 19.068,
+      "lng": 72.866,
+      "updatedAt": "2026-11-25",
+      "notes": "30.87 km each way (61.74 km combined 3-lane tunnels in 2 phases) linking BWSL, Coastal Rd, BKC, Airport T2, WEH & EEH. In-principle CM approval Nov 19, 2026.",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "event": "Maharashtra CM granted in-principle approval; MMRDA moving to appoint General Consultant."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-007",
+      "title": "Bengaluru North-South Twin Tunnel Road (Hebbal to Central Silk Board)",
+      "assetClass": "TUNNEL",
+      "authority": "B-SMILE",
+      "state": "Karnataka",
+      "highway": "Hebbal-Silk Board",
+      "lengthKm": 16.75,
+      "civilCostCr": 17698.0,
+      "mode": "BOT",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Adani Enterprises Ltd (L1 at Rs 22,267 Cr - Not Yet Awarded)",
+      "dprConsultant": "Rodic Consultants Pvt. Ltd. (DPR, Rs 9.5 Cr) / Altinok Consulting (Feasibility)",
+      "supervisionConsultant": "Pending Award",
+      "tenderId": "BSMILE-BLR-TUNNEL-2025",
+      "targetDate": "3 yrs post-award",
+      "lat": 12.978,
+      "lng": 77.594,
+      "updatedAt": "2026-11-25",
+      "notes": "BOOT/PPP (40% VGF). Adani L1 bid 26% above Rs 17,698 Cr estimate; awaiting Cabinet nod, Lalbagh ramp redesign & Karnataka HC PIL outcome.",
+      "history": [
+        {
+          "date": "2026-07-17",
+          "event": "Karnataka HC ordered any future contract subject to pending PILs; Cabinet review ongoing."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-008",
+      "title": "Shinkun La Twin-Tube Highway Tunnel (Nimu-Padum-Darcha Axis)",
+      "assetClass": "TUNNEL",
+      "authority": "BRO",
+      "state": "Himachal Pradesh / Ladakh",
+      "highway": "NPD Road (15,800 ft)",
+      "lengthKm": 4.1,
+      "civilCostCr": 1681.5,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 50,
+      "contractor": "Awarded at Rs 1,290 Cr re-tender (Contractor unnamed in SC 2025 INSC 215)",
+      "dprConsultant": "BRO Project Yojak / NHIDCL AEM Survey",
+      "supervisionConsultant": "BRO Project Yojak",
+      "tenderId": "BRO/ADGBRNW/04/2022-23",
+      "targetDate": "Aug 2028",
+      "lat": 32.908,
+      "lng": 77.199,
+      "updatedAt": "2026-10-18",
+      "notes": "World's highest highway tunnel (~15,800 ft). Secondary status reports 50% boring complete (May 2026); 298 km NPD road dedicated Oct 15, 2026.",
+      "history": [
+        {
+          "date": "2026-05-15",
+          "event": "50% tunnel boring reported; avalanche protection tendered under 2026_BRO_747094_1."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-009",
+      "title": "Anakkampoyil-Kalladi-Meppadi (Wayanad) Twin-Tube Tunnel",
+      "assetClass": "TUNNEL",
+      "authority": "KRCL",
+      "state": "Kerala",
+      "highway": "Kozhikode-Wayanad",
+      "lengthKm": 8.28,
+      "civilCostCr": 2134.5,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Dilip Buildcon Ltd (Tunnel Rs 1,341 Cr) & Royal Infra / Punia (Bridge/Approach)",
+      "dprConsultant": "Konkan Railway Corp. Ltd (SPV)",
+      "supervisionConsultant": "KRCL / KIIFB",
+      "tenderId": "KRCL-KER-WAYANAD-TUN",
+      "targetDate": "Late 2029 / 2030",
+      "lat": 11.488,
+      "lng": 76.085,
+      "updatedAt": "2026-08-15",
+      "notes": "4-lane NATM twin tunnel through Western Ghats. Stage-II Forest Clearance issued Feb 24, 2026; temporarily paused after July 7, 2026 Kalladi mudslide inquiry (% unpublished).",
+      "history": [
+        {
+          "date": "2026-02-24",
+          "event": "Final MoEFCC Stage-II forest clearance issued."
+        },
+        {
+          "date": "2026-07-07",
+          "event": "Kalladi monsoon mudslide triggered temporary suspension and safety audit."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-010",
+      "title": "Silkyara Bend-Barkot Bi-Directional Tunnel (Char Dham)",
+      "assetClass": "TUNNEL",
+      "authority": "NHIDCL",
+      "state": "Uttarakhand",
+      "highway": "NH-134",
+      "lengthKm": 4.86,
+      "civilCostCr": 1383.78,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Navayuga Engineering Company Ltd (NECL)",
+      "dprConsultant": "NHIDCL / MoRTH",
+      "supervisionConsultant": "Rodic Consultants Pvt. Ltd. (AE)",
+      "tenderId": "NHIDCL/SILKYARA/EPC",
+      "targetDate": "Finishing Ongoing",
+      "lat": 30.7575,
+      "lng": 78.2636,
+      "updatedAt": "2026-09-30",
+      "notes": "4.531 km tunnel + 0.328 km approach (civil contract Rs 853.79 Cr). Breakthrough achieved Apr 16, 2025; lining & E&M finishing ongoing in 2026 (2026 % unpublished).",
+      "history": [
+        {
+          "date": "2025-04-16",
+          "event": "Final excavation breakthrough achieved."
+        },
+        {
+          "date": "2026-07-16",
+          "event": "Finishing works ongoing under heightened safety scrutiny."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-011",
+      "title": "Singhpora-Vailoo Twin-Tube Tunnel (Under Sinthan Pass)",
+      "assetClass": "TUNNEL",
+      "authority": "NHIDCL",
+      "state": "Jammu & Kashmir",
+      "highway": "NH-244",
+      "lengthKm": 10.0,
+      "civilCostCr": 3568.0,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "EPC Bidding Active (Closes Dec 10, 2026)",
+      "dprConsultant": "TPF Getinsa Euroestudios S.L. - Rodic Consultants Pvt. Ltd.",
+      "supervisionConsultant": "To be appointed",
+      "tenderId": "2026_NHIDC_925785_1",
+      "targetDate": "60 mos post-award",
+      "lat": 33.582,
+      "lng": 75.512,
+      "updatedAt": "2026-12-09",
+      "notes": "Uni-directional twin tunnel under Sinthan Pass linking Kishtwar to Anantnag/Khanabal.",
+      "history": [
+        {
+          "date": "2026-09-25",
+          "event": "Bidding stage confirmed with 60-month construction schedule."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-012",
+      "title": "Sudhmahadev-Dranga Twin-Tube Tunnel (Chenani-Goha)",
+      "assetClass": "TUNNEL",
+      "authority": "NHIDCL",
+      "state": "Jammu & Kashmir",
+      "highway": "NH-244",
+      "lengthKm": 6.41,
+      "civilCostCr": 3876.0,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "EPC Bidding Stage",
+      "dprConsultant": "TPF Getinsa Euroestudios S.L. - Rodic Consultants Pvt. Ltd.",
+      "supervisionConsultant": "To be appointed",
+      "tenderId": "NHIDCL-JK-NH244-SD",
+      "targetDate": "TBD",
+      "lat": 33.025,
+      "lng": 75.365,
+      "updatedAt": "2026-09-25",
+      "notes": "4.5 km twin-tube tunnel + approach roads (Pkg-1 Ch 0+000 to 6+405).",
+      "history": [
+        {
+          "date": "2026-09-25",
+          "event": "Final DPR completed; EPC civil procurement initiated."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-013",
+      "title": "Peer Ki Gali Tunnel (Mughal Road) & Sadhna Pass Tunnel (NH-701)",
+      "assetClass": "TUNNEL",
+      "authority": "MoRTH",
+      "state": "Jammu & Kashmir",
+      "highway": "Mughal Rd / NH-701",
+      "lengthKm": 0,
+      "civilCostCr": 7160.0,
+      "mode": "EPC",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "Pending DPR & Sanction",
+      "dprConsultant": "SMEC (India) Pvt. Ltd. (Peer Ki Gali)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "MORTH-JK-PKG-SADHNA",
+      "targetDate": "TBD",
+      "lat": 33.631,
+      "lng": 74.519,
+      "updatedAt": "2026-10-03",
+      "notes": "Combined J&K border tunnel push: Peer Ki Gali (Rs 3,830 Cr, alignment compliance submitted Sept 9, 2026) & Sadhna Pass (Rs 3,330 Cr, NHIDCL execution under NH(O)). Lengths TBD in DPR.",
+      "history": [
+        {
+          "date": "2026-10-03",
+          "event": "MoRTH ADG (Tunnel) alignment observations complied with; awaiting final alignment nod."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-014",
+      "title": "NH-148AE 6-Lane Urban Road Tunnel (Dwarka Exp to Vasant Kunj)",
+      "assetClass": "TUNNEL",
+      "authority": "NHAI",
+      "state": "Delhi",
+      "highway": "NH-148AE",
+      "lengthKm": 4.98,
+      "civilCostCr": 0,
+      "mode": "HAM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Procurement Stage",
+      "dprConsultant": "SMEC International - SMEC India (JV)",
+      "supervisionConsultant": "IE RFP Open (Closes Dec 31, 2026)",
+      "tenderId": "2026_NHAI_298786_1",
+      "targetDate": "TBD",
+      "lat": 28.535,
+      "lng": 77.125,
+      "updatedAt": "2026-11-23",
+      "notes": "Connects Dwarka Expressway (NH-248BB) directly to Nelson Mandela Marg, Vasant Kunj. Estimated civil cost listed as Refer Docs in public RFP.",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "event": "NHAI floated Independent Engineer consultancy tender 2026_NHAI_298786_1."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-015",
+      "title": "Airoli-Katai Naka Freeway & Parsik Hill Twin Tunnel (Ph 1-3)",
+      "assetClass": "TUNNEL",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "Airoli-Katai Freeway",
+      "lengthKm": 12.71,
+      "civilCostCr": 1981.17,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Afcons Infrastructure Ltd (Ph-3 Rs 1,981.17 Cr)",
+      "dprConsultant": "MMRDA Engineering",
+      "supervisionConsultant": "MMRDA PMC",
+      "tenderId": "MMRDA-AKF-PH123",
+      "targetDate": "Dec 2026 (Ph1-2) / Oct 2028 (Ph3)",
+      "lat": 19.165,
+      "lng": 73.035,
+      "updatedAt": "2026-11-27",
+      "notes": "Ph-2 (2.57 km) 100% done; Ph-1 (3.43 km incl. 1.69 km Parsik Hill twin tunnel) 92% done; Ph-3 (6.71 km elevated, Rs 1,981.17 Cr contract) ~10% done (Ph 1-2 cost not stated in excerpt).",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "event": "MMRDA Commissioner inspected Airoli-Mumbra stretch targeting Dec 2026 opening."
+        }
+      ]
+    },
+    {
+      "id": "TUN-2026-017",
+      "title": "Silchar-Jiribam 4-Lane Highway with Tunnel (Pkg-2)",
+      "assetClass": "TUNNEL",
+      "authority": "NHIDCL",
+      "state": "Assam / Manipur",
+      "highway": "NH-37",
+      "lengthKm": 13.09,
+      "civilCostCr": 1186.2,
+      "mode": "HAM",
+      "stage": "AWARDED_NOT_STARTED",
+      "progressPct": 0,
+      "contractor": "Bhartia Infra Projects Limited (BIPL)",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "Undisclosed in Jun 2026 status PDF",
+      "tenderId": "NHIDCL-AS-NH37-PKG2",
+      "targetDate": "TBD",
+      "lat": 24.805,
+      "lng": 93.025,
+      "updatedAt": "2026-06-30",
+      "notes": "Awarded Oct 15, 2025; awaiting appointed date (0% progress) as of June 30, 2026 NHIDCL status report.",
+      "history": [
+        {
+          "date": "2025-10-15",
+          "event": "HAM contract awarded to BIPL at Rs 1,186.20 Cr TPC."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-001",
+      "title": "Dhubri-Phulbari 4-Lane Brahmaputra River Bridge",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "NHIDCL",
+      "state": "Assam / Meghalaya",
+      "highway": "NH-127B",
+      "lengthKm": 19.28,
+      "civilCostCr": 4997.04,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 64,
+      "contractor": "Larsen & Toubro (L&T Heavy Civil)",
+      "dprConsultant": "AECOM India - BPC Consultant India (DPR Rs 6.98 Cr)",
+      "supervisionConsultant": "Nippon Koei Co. Ltd. - TYPSA Consortium (AE)",
+      "tenderId": "2019_NHIDC_438727_1",
+      "targetDate": "Sept 2028",
+      "lat": 25.975,
+      "lng": 90.002,
+      "updatedAt": "2026-10-20",
+      "notes": "JICA ODA Phase-03 loan. 12.625 km main navigable extradosed bridge in Seismic Zone V (tender design support Ramboll & Bandi). 64% reported by The Sentinel; target Sept 2028.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "64%+ completion tracked; commissioning targeted Sept 2028."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-002",
+      "title": "Versova-Bandra Sea Link (Swatantrya Veer Savarkar Sea Link)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MSRDC",
+      "state": "Maharashtra",
+      "highway": "Mumbai Coastal Grid",
+      "lengthKm": 17.17,
+      "civilCostCr": 11333.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "APCO Infratech (70%) - Webuild S.p.A. (30%) JV",
+      "dprConsultant": "CES (I) / Parsons Brinckerhoff / Dar Al-Handasah (Design)",
+      "supervisionConsultant": "Louis Berger (Project Consultant)",
+      "tenderId": "MSRDC-VBSL-8L",
+      "targetDate": "Aug 2027 - Dec 2028",
+      "lat": 19.092,
+      "lng": 72.812,
+      "updatedAt": "2026-10-15",
+      "notes": "9.60 km 8-lane main sea bridge (300 m cable-stayed span) + connectors (wider VBSL + connector outlay Rs 18,121 Cr). Current 2026 % unpublished.",
+      "history": [
+        {
+          "date": "2026-05-01",
+          "event": "Rs 1,722.4 Cr Bandra Fort 3.55 km coastal connector budget approved."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-003",
+      "title": "Uttan-Virar Sea Link (Revised Versova-Virar / Vadhavan Link)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "Coastal Express Link",
+      "lengthKm": 55.12,
+      "civilCostCr": 58754.0,
+      "mode": "TBD",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Alignment Finalization & JICA Loan",
+      "dprConsultant": "Tata Consulting Engineers (Pre-FS) / JICA Study",
+      "supervisionConsultant": "MMRDA DPR/PMC Tender",
+      "tenderId": "MMRDA-UVSL-2025",
+      "targetDate": "TBD",
+      "lat": 19.342,
+      "lng": 72.775,
+      "updatedAt": "2026-11-20",
+      "notes": "24.35 km sea bridge + 30.77 km Uttan/Vasai/Virar connectors. Nov 2026 MMRDA presented inland route alternatives to cut cost by ~Rs 20,000 Cr.",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "event": "MMRDA presented inland cost-saving alignment options to Maharashtra CM."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-004",
+      "title": "Versova-Madh Cable-Stayed Creek Bridge (Malad Creek)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "BMC",
+      "state": "Maharashtra",
+      "highway": "Malad Creek Crossing",
+      "lengthKm": 2.06,
+      "civilCostCr": 2395.0,
+      "mode": "EPC",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": 0,
+      "contractor": "APCO Infratech (Awarded Aug 2024)",
+      "dprConsultant": "BMC Bridges Dept",
+      "supervisionConsultant": "BMC / PMC",
+      "tenderId": "BMC-VERSOVA-MADH",
+      "targetDate": "Mar 2029",
+      "lat": 19.136,
+      "lng": 72.801,
+      "updatedAt": "2026-12-09",
+      "notes": "600 m cable-stayed section (300 m main span). Bombay HC cleared 1,237 mangroves Sept 17, 2026; ground assessment started Nov-Dec 2026 (full civil work yet to begin).",
+      "history": [
+        {
+          "date": "2026-09-17",
+          "event": "Bombay High Court granted mangrove felling permission; BMC commenced ground assessment."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-006",
+      "title": "Phaphamau New 6-Lane Extradosed Ganga Bridge (Prayagraj)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MoRTH",
+      "state": "Uttar Pradesh",
+      "highway": "NH-96 / NH-330",
+      "lengthKm": 9.9,
+      "civilCostCr": 1948.25,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 95,
+      "contractor": "S.P. Singla Constructions Pvt. Ltd. (SPSCL)",
+      "dprConsultant": "MoRTH / NHAI",
+      "supervisionConsultant": "MoRTH / NHAI",
+      "tenderId": "MORTH-UP-PHAPHAMAU",
+      "targetDate": "Dec 25, 2026",
+      "lat": 25.502,
+      "lng": 81.862,
+      "updatedAt": "2026-12-10",
+      "notes": "UP's first 6-lane extradosed bridge (3.84 km main bridge). ~94-95% complete; load testing Dec 10-24, 2026; emergency lane open Dec 11; full traffic target Dec 25, 2026.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "event": "15-day load testing commenced across 50m/150m/200m spans; emergency lane opening Dec 11."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-007",
+      "title": "Sherpur-Dighwara 6-Lane Ganga Bridge (Patna Outer Ring Road)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "NHAI",
+      "state": "Bihar",
+      "highway": "NH-131G",
+      "lengthKm": 14.52,
+      "civilCostCr": 3012.27,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "S.P. Singla Constructions Pvt. Ltd. (SPSCL)",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI AE",
+      "tenderId": "NHAI-BR-NH131G-SD",
+      "targetDate": "2026-27",
+      "lat": 25.672,
+      "lng": 85.012,
+      "updatedAt": "2026-10-10",
+      "notes": "L1 bid Rs 3,012.27 Cr against Rs 4,994.79 Cr NHAI estimate; includes 10-year maintenance. Current physical % unpublished.",
+      "history": [
+        {
+          "date": "2026-10-10",
+          "event": "Ongoing EPC execution across Ganga channel parallel to JP Setu."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-008",
+      "title": "Vikramshila Parallel 4-Lane Ganga Bridge (Bhagalpur)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MoRTH",
+      "state": "Bihar",
+      "highway": "NH-131B",
+      "lengthKm": 15.0,
+      "civilCostCr": 1110.23,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 53.14,
+      "contractor": "S.P. Singla Constructions Pvt. Ltd. (SPSCL)",
+      "dprConsultant": "MoRTH / BRPNNL",
+      "supervisionConsultant": "MoRTH Supervision Consultant",
+      "tenderId": "MORTH-BR-VIKRAMSHILA",
+      "targetDate": "Mar 2029",
+      "lat": 25.274,
+      "lng": 87.024,
+      "updatedAt": "2026-10-31",
+      "notes": "53.14% complete as of Oct 2026 (Rs 623.01 Cr spent of Rs 1,110.23 Cr revised cost); 15 km total bridge + approach corridor.",
+      "history": [
+        {
+          "date": "2026-10-31",
+          "event": "53.14% physical progress recorded; completion targeted March 2029."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-009",
+      "title": "Bakhtiyarpur-Tajpur 4-Lane Greenfield Ganga Bridge",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "BSRDC",
+      "state": "Bihar",
+      "highway": "NH-31 to NH-28",
+      "lengthKm": 50.94,
+      "civilCostCr": 1599.57,
+      "mode": "BOT",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Navayuga Engineering Company Ltd (NJTBPL)",
+      "dprConsultant": "IBT Inc. (USA) & ASC Infratech (Design) / Grafix (Proof)",
+      "supervisionConsultant": "ICT Pvt. Ltd. - Rodic Consultants Pvt. Ltd. (JV IE)",
+      "tenderId": "BSRDC-DBFOT-BTGB",
+      "targetDate": "Dec 2026+",
+      "lat": 25.568,
+      "lng": 85.642,
+      "updatedAt": "2026-07-20",
+      "notes": "5.55 km main bridge + 45.39 km approaches on DBFOT (Toll) with GoI/GoB VGF; revived post-litigation & Sept 2024 span incident (2026 % unpublished).",
+      "history": [
+        {
+          "date": "2026-07-20",
+          "event": "Superstructure launching progressing toward revised Dec 2026 completion target."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-011",
+      "title": "Kasarvadavli-Kharbao Creek Bridge (Thane-Bhiwandi)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "Thane Creek Grid",
+      "lengthKm": 4.0,
+      "civilCostCr": 1884.36,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Afcons Infrastructure Ltd",
+      "dprConsultant": "MMRDA",
+      "supervisionConsultant": "SMEC International Pty Ltd (PMC)",
+      "tenderId": "MMRDA-THANE-KKCB",
+      "targetDate": "Apr 2028",
+      "lat": 19.275,
+      "lng": 72.992,
+      "updatedAt": "2026-11-14",
+      "notes": "3+3 lane creek bridge + steel composite ROB over Diva-Vasai rail & DFCC. Paired with Gaimukh-Payegaon (Rs 975 Cr Ashoka) & Kolshet-Kalher (Rs 288 Cr Ashoka).",
+      "history": [
+        {
+          "date": "2024-10-11",
+          "event": "Work order issued to Afcons; 42-month completion to April 2028."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-012",
+      "title": "Agardanda Creek Bridge (Revas-Redi Coastal Highway)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MSRDC",
+      "state": "Maharashtra",
+      "highway": "MSH-04 Coastal",
+      "lengthKm": 4.3,
+      "civilCostCr": 1031.6,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Hindustan Construction Company (HCC)",
+      "dprConsultant": "MSRDC",
+      "supervisionConsultant": "MSRDC PMC",
+      "tenderId": "MSRDC-T2722-MSH04",
+      "targetDate": "30-36 mos post-LOA",
+      "lat": 18.288,
+      "lng": 72.981,
+      "updatedAt": "2026-08-15",
+      "notes": "4,120 m main bridge near Dighi Port. Part of 8 SH-4 coastal creek bridges (Kundalika Rs 1,284 Cr, Bankot & Jaigad to Ashoka; Dharamtar to Afcons).",
+      "history": [
+        {
+          "date": "2024-10-14",
+          "event": "LOA issued to HCC at Rs 1,031.6 Cr with 10-year maintenance."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-013",
+      "title": "Middle Strait Creek Major Bridge (Balance EPC Work)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "NHIDCL",
+      "state": "Andaman & Nicobar",
+      "highway": "NH-04 (Old NH-223)",
+      "lengthKm": 1.96,
+      "civilCostCr": 371.88,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 12.98,
+      "contractor": "RKEC Projects Ltd - YFC Projects (JV) / Markolines (Rs 120.28 Cr Subcontract)",
+      "dprConsultant": "Pentacle Consultants Pvt. Ltd.",
+      "supervisionConsultant": "Undisclosed in June 2026 status PDF",
+      "tenderId": "NHIDCL-AN-NH04-MSCB",
+      "targetDate": "18 mos (Subcontract)",
+      "lat": 12.15,
+      "lng": 92.78,
+      "updatedAt": "2026-11-18",
+      "notes": "Connects South Andaman & Baratang Islands. 12.98% physical progress (June 30, 2026); Markolines won Rs 120.28 Cr bridge work order from RKEC on Nov 18, 2026.",
+      "history": [
+        {
+          "date": "2026-06-30",
+          "event": "NHIDCL status report recorded 12.98% physical progress."
+        },
+        {
+          "date": "2026-11-18",
+          "event": "Markolines Pavement Technologies announced Rs 120.28 Cr Middle Strait bridge subcontract (18 mos)."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-014",
+      "title": "Kopri-Patni Extradosed Creek Bridge (Thane-Airoli)",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "Thane Creek",
+      "lengthKm": 1.8,
+      "civilCostCr": 723.42,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Tender Published (May 7, 2026)",
+      "dprConsultant": "MMRDA",
+      "supervisionConsultant": "TBD",
+      "tenderId": "MMRDA-KOPRI-PATNI-2026",
+      "targetDate": "~2030",
+      "lat": 19.181,
+      "lng": 72.985,
+      "updatedAt": "2026-11-14",
+      "notes": "240 m 5+5 lane extradosed cable-stayed main span (revised cost Rs 723.42 Cr approved Feb 16, 2026).",
+      "history": [
+        {
+          "date": "2026-05-07",
+          "event": "Civil tender notice published by MMRDA."
+        }
+      ]
+    },
+    {
+      "id": "BRG-2026-018",
+      "title": "Odisha Major River Bridges FY 2026-27 MoU & Jorhat-Majuli Bridge",
+      "assetClass": "BRIDGE_SEALINK",
+      "authority": "OBCC",
+      "state": "Odisha / Assam",
+      "highway": "Mahanadi/Kathajodi/Brahmaputra",
+      "lengthKm": 0,
+      "civilCostCr": 2650.0,
+      "mode": "EPC",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "OBCC (Rs 2,000 Cr MoU) / MoRTH Re-tendering Jorhat-Majuli (Rs 650 Cr)",
+      "dprConsultant": "OBCC / Feasibility Stage",
+      "supervisionConsultant": "Odisha Works Dept / MoRTH",
+      "tenderId": "OBCC-FY2627-MOU",
+      "targetDate": "Phased",
+      "lat": 20.462,
+      "lng": 85.883,
+      "updatedAt": "2026-11-27",
+      "notes": "Odisha signed Rs 2,000 Cr infra & HLB MoU with OBCC (Nov 26, 2026); MoRTH replacing UPSBCL on Rs 650 Cr Jorhat-Majuli bridge.",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "event": "Odisha Works Dept executed Rs 2,000 Cr MoU with OBCC for high-level river bridges."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-001",
+      "title": "Pune Outer Ring Road (West W1-W5 & East E1-E7, incl. 8 Tunnels)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "MSRDC",
+      "state": "Maharashtra",
+      "highway": "Pune Ring Road",
+      "lengthKm": 168.98,
+      "civilCostCr": 42711.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 32,
+      "contractor": "MEIL (W1/E1/E3), Navayuga (W2-W4), GRIL (W5/E6), PNC (E2), RSIIL (E4), Afcons (E5/E7)",
+      "dprConsultant": "MSRDC",
+      "supervisionConsultant": "MSRDC PMC",
+      "tenderId": "MSRDC-PRR-WE",
+      "targetDate": "Dec 2027 (W) / Dec 2028 (E)",
+      "lat": 18.585,
+      "lng": 73.795,
+      "updatedAt": "2026-11-16",
+      "notes": "6-lane 120 kmph expressway circling Pune with 8 tunnels (11.29 km; 5.87 km Sinhagad tunnel 80% excavated) + Rs 10,502 Cr SE extension. Overall ~32% complete (June 2026).",
+      "history": [
+        {
+          "date": "2026-09-15",
+          "event": "Western stretch ~30% complete; SE 31.8 km link received admin approval Sept 2026."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-002",
+      "title": "Bengaluru Business Corridor / Peripheral Ring Road (PRR-1 & PRR-2)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "BDA",
+      "state": "Karnataka",
+      "highway": "Bengaluru PRR",
+      "lengthKm": 73.5,
+      "civilCostCr": 27000.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Shankaranarayana Constructions (Pkg-1 Rs 3,348-3,500 Cr); Pkgs 2-3 Pending",
+      "dprConsultant": "BDA / BBCL",
+      "supervisionConsultant": "BDA / BBCL",
+      "tenderId": "BDA-BBC-PRR1-PKG1",
+      "targetDate": "2029+",
+      "lat": 13.105,
+      "lng": 77.645,
+      "updatedAt": "2026-11-28",
+      "notes": "8-lane main + 4 service lanes (public estimates range Rs 17,000-27,000 Cr incl. ~Rs 21,000 Cr land). Pkg-1 (21 km) awarded June 2026; PRR-2 52.6 km final LA notified Sept 8, 2026.",
+      "history": [
+        {
+          "date": "2026-06-13",
+          "event": "LOA issued to Shankaranarayana Constructions for Package 1."
+        },
+        {
+          "date": "2026-09-08",
+          "event": "Final notification for 1,427 acres on PRR-2."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-003",
+      "title": "Varanasi Ganga & Varuna Elevated Corridors + 910m Cable-Stayed Bridge",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "Uttar Pradesh",
+      "highway": "NH-19 / NH-31 Ring Links",
+      "lengthKm": 89.26,
+      "civilCostCr": 25445.96,
+      "mode": "HAM",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending NHAI Civil Tender",
+      "dprConsultant": "MoRTH / NHAI",
+      "supervisionConsultant": "TBD",
+      "tenderId": "CCEA-2026-VNS-ELEV",
+      "targetDate": "TBD",
+      "lat": 25.3176,
+      "lng": 82.9739,
+      "updatedAt": "2026-07-15",
+      "notes": "CCEA approved July 15, 2026 (146th PPPAC May 30, 2026): Ganga Corridor 46.04 km (Rs 14,448 Cr) + Varuna Corridor 43.22 km (Rs 10,998 Cr).",
+      "history": [
+        {
+          "date": "2026-07-15",
+          "event": "CCEA approved Rs 25,445.96 Cr across both elevated Varanasi corridors."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-004",
+      "title": "Amaravati Outer Ring Road (Vijayawada-Guntur-Tenali Greenfield)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "Andhra Pradesh",
+      "highway": "Amaravati ORR",
+      "lengthKm": 195.13,
+      "civilCostCr": 11488.79,
+      "mode": "HAM",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Civil Tender",
+      "dprConsultant": "Aarvee Associates Architects Engineers & Consultants Pvt. Ltd.",
+      "supervisionConsultant": "TBD",
+      "tenderId": "PPPAC-153-AMV-ORR",
+      "targetDate": "TBD",
+      "lat": 16.5062,
+      "lng": 80.648,
+      "updatedAt": "2026-10-24",
+      "notes": "6-lane access-controlled 189 km ring road + Chinakakani-Tenali & Guntur-Narakodur spurs. 153rd PPPAC final approval Oct 24, 2026.",
+      "history": [
+        {
+          "date": "2026-10-24",
+          "event": "153rd PPPAC granted final approval for Rs 11,488.79 Cr HAM corridor."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-005",
+      "title": "Hyderabad Regional Ring Road (Northern Portion, Girmapur-Tangad Palle)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "Telangana",
+      "highway": "Hyderabad RRR North",
+      "lengthKm": 161.52,
+      "civilCostCr": 7492.84,
+      "mode": "HAM",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Civil Tender",
+      "dprConsultant": "K&J Projects Pvt. Ltd.",
+      "supervisionConsultant": "TBD",
+      "tenderId": "PPPAC-143-HRRR-N",
+      "targetDate": "TBD",
+      "lat": 17.755,
+      "lng": 78.525,
+      "updatedAt": "2026-10-01",
+      "notes": "6-lane greenfield northern ring (143rd PPPAC approved Apr 10, 2026). Separate 189 km Southern RRR in pipeline.",
+      "history": [
+        {
+          "date": "2026-04-10",
+          "event": "143rd PPPAC granted final approval (Rs 7,492.84 Cr)."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-006",
+      "title": "Pune-Shirur 6-Lane Partially Elevated Highway (UHPFRC Tech)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "MSIDC",
+      "state": "Maharashtra",
+      "highway": "NH-753F",
+      "lengthKm": 53.4,
+      "civilCostCr": 7300.0,
+      "mode": "BOT",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Welspun Enterprises Ltd (29-yr DBFOT Sub-Concession)",
+      "dprConsultant": "MSIDC",
+      "supervisionConsultant": "MSIDC",
+      "tenderId": "MSIDC-PUNE-SHIRUR-2026",
+      "targetDate": "4 yrs post-AD",
+      "lat": 18.675,
+      "lng": 74.142,
+      "updatedAt": "2026-12-05",
+      "notes": "Uses Malaysian UHPFRC tech for up to 120 m pillar spans. Sub-concession signed July 13, 2026; Lonikand casting yard targeting Dec 20, 2026.",
+      "history": [
+        {
+          "date": "2026-07-13",
+          "event": "Welspun Enterprises executed Rs 7,300 Cr DBFOT sub-concession agreement."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-007",
+      "title": "Kaziranga Wildlife-Friendly Elevated Corridor (Kaliabor-Numaligarh)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "Assam",
+      "highway": "NH-715",
+      "lengthKm": 85.6,
+      "civilCostCr": 6957.0,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "18 Bids Received (Balance for Award)",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "TBD",
+      "tenderId": "NHAI-AS-NH715-KNP",
+      "targetDate": "TBD",
+      "lat": 26.595,
+      "lng": 93.362,
+      "updatedAt": "2026-11-26",
+      "notes": "34.5 km elevated wildlife viaducts (18.3 + 11.2 + 5 km) across 85.6 km corridor. Foundation laid Jan 18, 2026; listed in Nov 2026 BFA.",
+      "history": [
+        {
+          "date": "2026-03-13",
+          "event": "NHAI received 18 bids for Kaliabor-Numaligarh & Kaziranga elevated corridor."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-008",
+      "title": "Chennai Port-Maduravoyal Double-Decker Elevated Expressway",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "Tamil Nadu",
+      "highway": "NH-48 / NHDP-VII",
+      "lengthKm": 20.6,
+      "civilCostCr": 5855.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "J. Kumar Infraprojects Ltd (Lead Contractor)",
+      "dprConsultant": "Wilbur Smith Associates",
+      "supervisionConsultant": "NHAI AE",
+      "tenderId": "2022_NHAI_122542_1",
+      "targetDate": "Nov 2027",
+      "lat": 13.076,
+      "lng": 80.218,
+      "updatedAt": "2026-10-15",
+      "notes": "4-lane double-decker along Cooum river & NH-48 median; appointed date Nov 23, 2023. Adjoining 8.1 km Maduravoyal-ORR HAM tender (Rs 1,078.5 Cr) closes Dec 10, 2026.",
+      "history": [
+        {
+          "date": "2026-09-26",
+          "event": "152nd PPPAC cleared adjoining Rs 1,078.51 Cr Maduravoyal-Chennai ORR elevated extension."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-009",
+      "title": "Guwahati Ring Road & Kuruwa-Narangi Brahmaputra Bridge",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "Assam",
+      "highway": "Guwahati Ring Road",
+      "lengthKm": 0,
+      "civilCostCr": 4954.5,
+      "mode": "BOT",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 1.63,
+      "contractor": "NHAI Concessionaire",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE",
+      "tenderId": "NHAI-AS-GHYRR",
+      "targetDate": "Delayed (4-yr orig.)",
+      "lat": 26.165,
+      "lng": 91.815,
+      "updatedAt": "2026-12-11",
+      "notes": "Includes major Kuruwa-Narangi Brahmaputra bridge. Flagged Dec 11, 2026 for achieving only 1.63% progress by November.",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "event": "Progress audit flagged 1.63% completion as of November 2026."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-010",
+      "title": "Sewri-Worli Elevated Connector & Elphinstone Double-Decker ROB",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "MMRDA",
+      "state": "Maharashtra",
+      "highway": "Atal Setu-Coastal Link",
+      "lengthKm": 0,
+      "civilCostCr": 1286.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 60,
+      "contractor": "J. Kumar Infraprojects Ltd (with MRIDC / MahaRail girders)",
+      "dprConsultant": "MMRDA",
+      "supervisionConsultant": "MMRDA PMC",
+      "tenderId": "MMRDA-SWEC",
+      "targetDate": "May 31, 2027",
+      "lat": 19.004,
+      "lng": 72.835,
+      "updatedAt": "2026-11-27",
+      "notes": "Links Atal Setu (MTHL) directly to Mumbai Coastal Road. MMRDA reported ~60% overall; Elphinstone ROB 63-80% complete with 92m steel girder launch Dec 2026.",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "event": "MahaRail scheduled 92m steel girder sliding over railway tracks; revised deadline May 31, 2027."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-011",
+      "title": "Gurugram SPR Elevated Corridor (NH-48 to Vatika Chowk) & B-SMILE Urban Corridors",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "GMDA",
+      "state": "Haryana / Karnataka",
+      "highway": "SPR Gurugram / BLR",
+      "lengthKm": 4.2,
+      "civilCostCr": 1285.5,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Bids Closing Dec 14-21, 2026",
+      "dprConsultant": "GMDA (Fresh DPR for Ghata-Vatika 6 km)",
+      "supervisionConsultant": "GMDA AE Tender #58242825 (Closes Dec 22)",
+      "tenderId": "2026_HRY_551863_1",
+      "targetDate": "30 mos post-award",
+      "lat": 28.402,
+      "lng": 77.018,
+      "updatedAt": "2026-12-09",
+      "notes": "GMDA SPR 4+4 elevated corridor (Rs 776.19 Cr) + B-SMILE Bengaluru Sirsi-Nayandahalli elevated corridor (Rs 509.31 Cr; 3 additional B-SMILE indents open).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "event": "Corrigendum active on GMDA SPR EPC (closes Dec 21) & B-SMILE elevated indents (close Dec 14)."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-012",
+      "title": "Hyderabad Elevated Corridor Project (NDB USD 395M) & Odisha CRRR (110.8 km)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "HMDA",
+      "state": "Telangana / Odisha",
+      "highway": "NH-44 / CRRR Odisha",
+      "lengthKm": 110.83,
+      "civilCostCr": 0,
+      "mode": "HAM",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Civil Tender",
+      "dprConsultant": "Geo Designs JV & Chaitanya Projects (Odisha CRRR 110.83 km)",
+      "supervisionConsultant": "HMDA / NHAI",
+      "tenderId": "NDB-HMDA-2026-395M",
+      "targetDate": "TBD",
+      "lat": 17.455,
+      "lng": 78.498,
+      "updatedAt": "2026-09-17",
+      "notes": "New Development Bank approved USD 395 million financing for HMDA elevated corridors Sept 17, 2026 (INR total not published); NH-44 Paradise-Dairy Farm LA gazetted.",
+      "history": [
+        {
+          "date": "2026-09-17",
+          "event": "BRICS New Development Bank approved USD 395 million sovereign loan for HMDA."
+        }
+      ]
+    },
+    {
+      "id": "ELV-2026-013",
+      "title": "Kolkata Ring Road (250 km) & Bangalore STRR Balance (144.3 km)",
+      "assetClass": "ELEVATED_RING_ROAD",
+      "authority": "NHAI",
+      "state": "West Bengal / Karnataka",
+      "highway": "Kolkata RR / NH-948A",
+      "lengthKm": 250.0,
+      "civilCostCr": 14200.0,
+      "mode": "HAM",
+      "stage": "DPR_TENDERED",
+      "progressPct": null,
+      "contractor": "Pending DPR / BFA",
+      "dprConsultant": "Kolkata RR RFP Open (Nov 2026); Louis Berger (STRR)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_KOLRING_01",
+      "targetDate": "TBD",
+      "lat": 22.6915,
+      "lng": 88.3953,
+      "updatedAt": "2026-11-27",
+      "notes": "Kolkata 250 km Ring Road (Rs 14,000-14,200 Cr) announced alongside Rs 20,000 Cr Dankuni-Kolaghat 8-lane corridor.",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "event": "DPR RFP issued for 250 km Kolkata Ring Road."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-001",
+      "title": "Maharashtra Shaktipeeth Expressway (Wardha/Nagpur to Goa Border)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MSRDC",
+      "state": "Maharashtra",
+      "highway": "Shaktipeeth Mahamarg",
+      "lengthKm": 856.77,
+      "civilCostCr": 100000.0,
+      "mode": "EPC",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending LA & Civil Bidding",
+      "dprConsultant": "MSRDC Empaneled DPR Consultants (4 Pkgs)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "MSRDC-SHAKTIPEETH-2026",
+      "targetDate": "TBD",
+      "lat": 18.408,
+      "lng": 76.56,
+      "updatedAt": "2026-12-05",
+      "notes": "6-lane greenfield revised from 802.6 km to 856.77 km (Apr 2026); cost revised to Rs 1 lakh Cr (Rs 20,787 Cr cleared for LA; Kolhapur surveys paused post-Assembly).",
+      "history": [
+        {
+          "date": "2026-04-01",
+          "event": "Revised 856.765 km alignment approved; estimated cost rose to Rs 1,00,000 Cr."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-002",
+      "title": "Delhi-Mumbai Expressway (NE-4, 52 Packages — 929+ km Open)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Delhi / HR / RJ / MP / GJ / MH",
+      "highway": "NE-4",
+      "lengthKm": 1386.0,
+      "civilCostCr": 96547.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": 75,
+      "contractor": "L&T, GRIL, APCO, IRB, Ashoka Buildcon (L1 Nov 2026 Gujarat bal.)",
+      "dprConsultant": "ICT Pvt. Ltd. (Vadodara-Kim Ph-1B)",
+      "supervisionConsultant": "Multiple NHAI AEs/IEs",
+      "tenderId": "NHAI-NE4-DME-52PKG",
+      "targetDate": "Mar-Apr 2028 (Full)",
+      "lat": 22.7196,
+      "lng": 74.256,
+      "updatedAt": "2026-11-18",
+      "notes": "75-80% complete overall (Rs 77,558 Cr spent by Dec 2025; 929+ km open); 55 km Limkheda-Godhra opened Oct 2026; Gujarat Pkg 8/9/10 delayed to Mar 2028 (Ashoka L1 for Rs 1,465 Cr balance).",
+      "history": [
+        {
+          "date": "2026-10-13",
+          "event": "55 km Limkheda-Godhra stretch opened."
+        },
+        {
+          "date": "2026-11-18",
+          "event": "Ashoka Buildcon emerged L1 for Rs 1,465 Cr balance work on Jujuwa-Gandeva."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-003",
+      "title": "Virar-Alibaug Multi-Modal Corridor (VAMMC)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MSRDC",
+      "state": "Maharashtra",
+      "highway": "MMR Multi-Modal",
+      "lengthKm": 126.0,
+      "civilCostCr": 53862.74,
+      "mode": "EPC",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Civil Bidding / LA Stage",
+      "dprConsultant": "MMRDA / MSRDC Feasibility & DPR",
+      "supervisionConsultant": "TBD",
+      "tenderId": "MSRDC-VAMMC-126",
+      "targetDate": "Start Mar 2027 (Est.)",
+      "lat": 19.012,
+      "lng": 73.128,
+      "updatedAt": "2026-09-20",
+      "notes": "Phase-1 Navghar (Virar) to Chirner (JNPT) 79 km; Maharashtra Economic Survey 2025-26 cites Rs 53,863-66,253 Cr.",
+      "history": [
+        {
+          "date": "2026-09-20",
+          "event": "Land acquisition progressing; civil start projected March 2027."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-005",
+      "title": "Arunachal Frontier Highway (NH-913 Border Spine)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Arunachal Pradesh",
+      "highway": "NH-913",
+      "lengthKm": 1500.0,
+      "civilCostCr": 44000.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "BIPL - Shivam Transcon JV (Pkgs I & III), J Infratech Ltd (Hunli-Ithun)",
+      "dprConsultant": "NHIDCL / MoRTH",
+      "supervisionConsultant": "Undisclosed in Apr 2026 status PDF",
+      "tenderId": "NHIDCL-AR-NH913",
+      "targetDate": "Phased",
+      "lat": 28.325,
+      "lng": 95.955,
+      "updatedAt": "2026-11-27",
+      "notes": "1,500-1,748 km strategic LAC corridor (Mago to Vijaynagar); 8 packages covering 266 km initiated (Apr 2026 NHIDCL PDF: Hunli-Hayuliang Pkg-I 16.75%, Pkg-III 1.7%, Hunli-Ithun 49.23%).",
+      "history": [
+        {
+          "date": "2026-04-30",
+          "event": "NHIDCL Apr 2026 status confirmed active execution across Hunli-Hayuliang & Ithun packages."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-006",
+      "title": "Gujarat Namo Shakti Greenfield Expressway (Deesa-Pipavav)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "GSRDC",
+      "state": "Gujarat",
+      "highway": "Namo Shakti Exp",
+      "lengthKm": 430.0,
+      "civilCostCr": 39120.0,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Bids Invited (Dec 2026)",
+      "dprConsultant": "GSRDC DPR Completed",
+      "supervisionConsultant": "TBD",
+      "tenderId": "GSRDC-NAMOSHAKTI-2026",
+      "targetDate": "2029",
+      "lat": 22.725,
+      "lng": 71.635,
+      "updatedAt": "2026-12-10",
+      "notes": "6/8-lane greenfield linking Banaskantha/DME/AJE to Saurashtra/Pipavav; part of Gujarat's Rs 96,000 Cr 1,100 km expressway grid.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "event": "DPR completed by Gujarat Govt and civil bids invited targeting 2029 completion."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-008",
+      "title": "Buxar-Bhagalpur 6-Lane Greenfield Expressway (100m RoW)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "Bihar RCD",
+      "state": "Bihar",
+      "highway": "Buxar-Bhagalpur Exp",
+      "lengthKm": 348.0,
+      "civilCostCr": 36016.0,
+      "mode": "EPC",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Tender",
+      "dprConsultant": "L&T Infrastructure Engineering Ltd (Fee Rs 11.40 Cr)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "BRCD-EXP-2026-348",
+      "targetDate": "TBD",
+      "lat": 25.35,
+      "lng": 85.82,
+      "updatedAt": "2026-12-10",
+      "notes": "6-lane greenfield across 13 Bihar districts with 13 interchanges; tender readiness & 100m RoW LA reviewed Dec 10, 2026.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "event": "Bihar RCD Secretary reviewed drone surveys, soil tests & LA readiness."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-009",
+      "title": "Varanasi-Ranchi-Kolkata 6-Lane Greenfield Expressway (18 Pkgs)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "UP / Bihar / Jharkhand / WB",
+      "highway": "NH-319B",
+      "lengthKm": 623.0,
+      "civilCostCr": 35000.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NKC (P1), PNC (P2/3/6), GRIL (P7), Tracks & Towers-RVNL (P8), Ram Kripal (P9), HG Infra (P10/13), Ceigall (P11/12)",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "ICT Pvt. Ltd. (IE Pkg-10)",
+      "tenderId": "NHAI-VRK-18PKG",
+      "targetDate": "2027-28",
+      "lat": 23.955,
+      "lng": 85.625,
+      "updatedAt": "2026-06-01",
+      "notes": "HG Infra Pkg-10 (Rs 1,303.11 Cr, 9% Dec 2025, AD May 30, 2026) & Pkg-13 (Rs 925.11 Cr, 19.4% Dec 2025). WB Pkgs 14-18 & Bihar Pkgs 4-5 in bidding.",
+      "history": [
+        {
+          "date": "2026-05-30",
+          "event": "Appointed Date received for Jharkhand Pkg-10 (HG Infra); forest clearances active."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-010",
+      "title": "Gorakhpur-Siliguri Greenfield High-Speed Corridor",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "UP / Bihar / West Bengal",
+      "highway": "Gorakhpur-Siliguri",
+      "lengthKm": 568.7,
+      "civilCostCr": 27714.86,
+      "mode": "HAM",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Civil Tender",
+      "dprConsultant": "NHAI (Revised Rs 73,000 Cr wider est. also reported Nov 2026)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "PPPAC-153-GKP-SLG",
+      "targetDate": "TBD",
+      "lat": 26.425,
+      "lng": 86.485,
+      "updatedAt": "2026-11-02",
+      "notes": "153rd PPPAC final approval Oct 24, 2026 (Rs 27,714.86 Cr for 568.7 km incl. 43 km spur; 415 km in Bihar). Forest clearance active in Araria/Kishanganj/Supaul.",
+      "history": [
+        {
+          "date": "2026-10-24",
+          "event": "153rd PPPAC granted final HAM approval; LA & forest clearances ongoing."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-011",
+      "title": "Vindhya Expressway (UP) & Ganga Expressway Phase-2 (Haridwar/Ballia/Jewar)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "UPEIDA",
+      "state": "Uttar Pradesh / Uttarakhand",
+      "highway": "UPEIDA Phase-2 Grid",
+      "lengthKm": 905.54,
+      "civilCostCr": 36781.0,
+      "mode": "TBD",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "UPEIDA Global DPR / Pre-Construction",
+      "supervisionConsultant": "TBD",
+      "tenderId": "UPEIDA-VINDHYA-GE2",
+      "targetDate": "TBD",
+      "lat": 25.145,
+      "lng": 82.565,
+      "updatedAt": "2026-12-08",
+      "notes": "Combines Vindhya Exp (333.54 km + 117 km Purvanchal link, Rs 26,020 Cr) & Ganga Exp Ph-2 (455 km; Haridwar spur Rs 10,761 Cr cleared Aug 25, 2026) + 74.5 km Jewar link.",
+      "history": [
+        {
+          "date": "2026-08-25",
+          "event": "UP Cabinet cleared Rs 10,761 Cr Meerut-Haridwar extension; Vindhya Exp notices updated Dec 8, 2026."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-012",
+      "title": "Delhi-Amritsar-Katra Expressway (Phase-I & II)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Delhi / HR / PB / J&K",
+      "highway": "DAK Expressway",
+      "lengthKm": 650.0,
+      "civilCostCr": 25000.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "KCC Buildcon, CDS Infra, NKC, Ceigall, Evrascon-KMC, MEIL (P14), Vishwa Samudra (P15), Shivalaya (P16), Gawar (P18)",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "Rodic Consultants Pvt. Ltd. (Amritsar Link)",
+      "tenderId": "NHAI-DAK-650",
+      "targetDate": "Phased",
+      "lat": 31.326,
+      "lng": 75.5762,
+      "updatedAt": "2026-10-01",
+      "notes": "4-lane expandable to 8 linking Bahadurgarh/KMP to Amritsar & Katra (overall 2026 % unpublished).",
+      "history": [
+        {
+          "date": "2026-03-01",
+          "event": "Phase-II Punjab Gurdaspur-Balsua spur (38.8 km) listed in NHAI Balance for Award."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-013",
+      "title": "Pune-Chhatrapati Sambhajinagar Greenfield Expressway + NH-753F",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MSIDC",
+      "state": "Maharashtra",
+      "highway": "NH-753F Greenfield",
+      "lengthKm": 0,
+      "civilCostCr": 25000.0,
+      "mode": "TBD",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "MSIDC / MoRTH",
+      "supervisionConsultant": "TBD",
+      "tenderId": "MSIDC-PUNE-CSN-2026",
+      "targetDate": "TBD",
+      "lat": 19.255,
+      "lng": 74.745,
+      "updatedAt": "2026-10-15",
+      "notes": "Joint Govt of Maharashtra (MSIDC) & MoRTH flagship Marathwada-Pune greenfield corridor (length TBD in MSIDC portfolio table).",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "event": "Active in MSIDC Rs 2.33 lakh Cr project portfolio."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-014",
+      "title": "Shillong-Silchar 4-Lane Greenfield High-Speed Corridor (4 Pkgs)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Meghalaya / Assam",
+      "highway": "Mawlyngkhung-Panchgram",
+      "lengthKm": 166.8,
+      "civilCostCr": 22864.0,
+      "mode": "HAM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "NKC Projects Pvt. Ltd. (L1 for Pkgs 1 & 2, 78.6 km); Pkgs 3 & 4 Pending",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHIDC_892270_1",
+      "targetDate": "TBD",
+      "lat": 25.325,
+      "lng": 92.345,
+      "updatedAt": "2026-10-24",
+      "notes": "144.8 km Meghalaya + 22 km Assam. CCEA approved Apr 2025; foundation laid Mar 14, 2026; NKC emerged L1 for Pkgs 1 & 2 (Rs 14,327 Cr) Oct 2026.",
+      "history": [
+        {
+          "date": "2026-10-24",
+          "event": "NKC Projects emerged L1 for Packages 1 & 2 (78.6 km); Pkgs 3 & 4 financial eval pending."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-015",
+      "title": "Raipur-Visakhapatnam 6-Lane Economic Corridor",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Chhattisgarh / Odisha / AP",
+      "highway": "NH-130CD / EC-15",
+      "lengthKm": 464.66,
+      "civilCostCr": 20000.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple HAM Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE",
+      "tenderId": "NHAI-EC15-RVEC",
+      "targetDate": "Mar 2027",
+      "lat": 19.655,
+      "lng": 82.225,
+      "updatedAt": "2026-12-01",
+      "notes": "Delayed >3 years due to cracks & embankment subsidence in Chhattisgarh (Dudhawa-Dhanora; 2 of 3 CG packages complete); target pushed to March 2027.",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "event": "Remediation underway on cracked Chhattisgarh stretches; revised target March 2027."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-016",
+      "title": "Patna-Purnia 6-Lane Greenfield Expressway (NE-9)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Bihar",
+      "highway": "NE-9",
+      "lengthKm": 245.0,
+      "civilCostCr": 18042.0,
+      "mode": "HAM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Package Tendering Underway",
+      "dprConsultant": "Lion Engineering Consultant Pvt. Ltd.",
+      "supervisionConsultant": "TBD",
+      "tenderId": "NHAI-NE9-PAT-PRN",
+      "targetDate": "2028-29",
+      "lat": 25.855,
+      "lng": 86.555,
+      "updatedAt": "2026-11-11",
+      "notes": "245-282 km Bihar's first intra-state greenfield expressway (20 major bridges, 11 ROBs). DPR approved; 3D LA & package bidding active.",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "event": "LA progressing across 6-7 districts; civil packages under bidding."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-017",
+      "title": "Bengaluru-Chennai Expressway (NE-7 — 10 Packages)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Karnataka / AP / Tamil Nadu",
+      "highway": "NE-7",
+      "lengthKm": 262.0,
+      "civilCostCr": 17930.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Dilip Buildcon (KA1/2, AP3), KCC (KA3, TN2), Montecarlo (AP1, TN1), APCO (AP2), DP Jain (TN3), RCC (TN4)",
+      "dprConsultant": "Egis India Consulting Engineers Pvt. Ltd. (Ph-III)",
+      "supervisionConsultant": "O&M IE RFP Open (2026_NHAI_299606_1)",
+      "tenderId": "NHAI-NE7-BCE",
+      "targetDate": "Early 2027",
+      "lat": 13.112,
+      "lng": 78.842,
+      "updatedAt": "2026-12-07",
+      "notes": "Karnataka 71 km open Dec 2024; AP 25 km (Bethamangala-Baireddypalle) opened June 2026; balance due early 2027.",
+      "history": [
+        {
+          "date": "2026-06-15",
+          "event": "First 25 km Andhra Pradesh stretch opened to traffic."
+        },
+        {
+          "date": "2026-12-07",
+          "event": "NHAI floated O&M IE tender for AP Packages I-III."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-018",
+      "title": "Bhopal-Sagar-Kabrai & Bhopal-Jabalpur Greenfield Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Madhya Pradesh / UP",
+      "highway": "NH-146 / Vision 2047",
+      "lengthKm": 635.0,
+      "civilCostCr": 16500.0,
+      "mode": "TBD",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "Chaitanya Projects Consultancy Ltd (BSK 380 km) & L.N. Malviya (Bhopal-Jabalpur 255 km)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_BSK_380",
+      "targetDate": "TBD",
+      "lat": 23.8388,
+      "lng": 78.7378,
+      "updatedAt": "2026-10-14",
+      "notes": "Combined MP greenfield high-speed corridor DPR cluster in Oct 2026 NHAI Balance for Award (Rs 16,500 Cr BSK est.; Bhopal-Jabalpur cost TBD).",
+      "history": [
+        {
+          "date": "2026-10-14",
+          "event": "Alignment & DPR field surveys ongoing across both MP corridors."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-019",
+      "title": "New Mumbai-Pune Greenfield Expressway & Chandigarh-Baddi-Shimla",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Maharashtra / HP",
+      "highway": "NE-Mum-Pune / NH-05",
+      "lengthKm": 235.0,
+      "civilCostCr": 25000.0,
+      "mode": "TBD",
+      "stage": "DPR_TENDERED",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "DPR Bids Active / Tech Evaluation (Est. DPR Rs 15.91 Cr combined)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_MUMPUNE_DPR",
+      "targetDate": "TBD",
+      "lat": 18.7557,
+      "lng": 73.4091,
+      "updatedAt": "2026-12-10",
+      "notes": "Mumbai-Pune Greenfield (130 km, Rs 15,600 Cr, Corrigendum-13 Dec 10, 2026) & Chandigarh-Baddi-Shimla (105 km, Rs 9,400 Cr, 2026_NHAI_284476_1).",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "event": "Corrigendum-13 issued for Mumbai-Pune Greenfield DPR."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-020",
+      "title": "Rameshwar-Paradeep Coastal Highway (NH-316A) & Trichy-Karur-Coimbatore",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Odisha / Tamil Nadu",
+      "highway": "NH-316A / NH-81",
+      "lengthKm": 390.1,
+      "civilCostCr": 17200.79,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "17 Civil Bidders Eval (Odisha Coastal); TN DPR QCBS Eval",
+      "dprConsultant": "Consulting Engineering Services (India) Pvt. Ltd. (Odisha Coastal)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_ODISHA_COAST",
+      "targetDate": "TBD",
+      "lat": 19.8876,
+      "lng": 86.0945,
+      "updatedAt": "2026-09-08",
+      "notes": "CCEA approved Rs 8,300.79 Cr Odisha Coastal Hwy (160.1 km); Trichy-Karur-Coimbatore (230 km, Rs 8,900 Cr) in DPR QCBS eval.",
+      "history": [
+        {
+          "date": "2026-08-28",
+          "event": "17 civil bids opened for Rameshwar-Paradeep Packages I & II."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-021",
+      "title": "Hyderabad-Vijayawada-Machilipatnam 6-Laning (NH-65) & Indore Eastern Bypass",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MoRTH",
+      "state": "Telangana / AP / MP",
+      "highway": "NH-65 / NH-52",
+      "lengthKm": 361.63,
+      "civilCostCr": 11989.08,
+      "mode": "HAM",
+      "stage": "LA_AND_CLEARANCES",
+      "progressPct": null,
+      "contractor": "Pending Civil Tender",
+      "dprConsultant": "MoRTH / NHAI",
+      "supervisionConsultant": "TBD",
+      "tenderId": "PPPAC-150-NH65",
+      "targetDate": "TBD",
+      "lat": 16.955,
+      "lng": 79.825,
+      "updatedAt": "2026-08-08",
+      "notes": "150th PPPAC approved Rs 8,372 Cr NH-65 6-laning (Aug 8, 2026); 143rd PPPAC approved Rs 3,617.08 Cr Indore Eastern Bypass (Apr 10, 2026).",
+      "history": [
+        {
+          "date": "2026-08-08",
+          "event": "150th PPPAC granted final approval for NH-65 six-laning."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-023",
+      "title": "Varanasi-Jaunpur-Sultanpur-Lucknow (NH-731) & Panipat-Gorakhpur (NH-709AD)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Uttar Pradesh / Haryana",
+      "highway": "NH-731 / NH-709AD",
+      "lengthKm": 925.0,
+      "civilCostCr": 6850.0,
+      "mode": "TBD",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "Dhruv Consultancy - Artefacts (NH-731, Rs 3.95 Cr); Chaitanya (PG Ph-1) & ICT (PG Ph-2)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "UPDIV-21013/367/2025",
+      "targetDate": "TBD",
+      "lat": 26.458,
+      "lng": 82.072,
+      "updatedAt": "2026-03-19",
+      "notes": "Major UP high-speed DPR cluster: 265 km NH-731 (Rs 6,850 Cr est.) & 660 km Panipat-Gorakhpur greenfield corridor (cost TBD).",
+      "history": [
+        {
+          "date": "2026-03-19",
+          "event": "LOA issued to Dhruv Consultancy - Artefacts JV for NH-731 DPR (Rs 3.95 Cr)."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-024",
+      "title": "Kotputli-Kishangarh Greenfield Expressway (DBFOT)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "RSRDC",
+      "state": "Rajasthan",
+      "highway": "Kotputli-Kishangarh",
+      "lengthKm": 209.5,
+      "civilCostCr": 5951.36,
+      "mode": "BOT",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tender Closing Feb 15, 2027",
+      "dprConsultant": "RSRDC",
+      "supervisionConsultant": "TBD",
+      "tenderId": "RSRDC-58902320",
+      "targetDate": "TBD",
+      "lat": 27.155,
+      "lng": 75.425,
+      "updatedAt": "2026-12-09",
+      "notes": "4/6-lane access-controlled greenfield expressway Ch 0.000 (NH-148B) to Ch 209.496 (Kishangarh) on BOT (Toll).",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "event": "Live DBFOT civil tender active with Feb 15, 2027 closing date."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-025",
+      "title": "Ujjain-Jaora 4-Lane Greenfield Expressway (Simhastha 2028 Link)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MPRDC",
+      "state": "Madhya Pradesh",
+      "highway": "Ujjain-Jaora Exp",
+      "lengthKm": 98.73,
+      "civilCostCr": 5017.0,
+      "mode": "BOT",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Ujjain Jaora Mahakaleshwar Highways / LLC Volgadorstroy",
+      "dprConsultant": "MPRDC",
+      "supervisionConsultant": "MPRDC",
+      "tenderId": "MPRDC-UJJAIN-JAORA",
+      "targetDate": "Mid-2028",
+      "lat": 23.425,
+      "lng": 75.445,
+      "updatedAt": "2026-07-10",
+      "notes": "Links Ujjain directly to Delhi-Mumbai Expressway ahead of Simhastha 2028; 9 major bridges & 3 ROBs (progress % unpublished).",
+      "history": [
+        {
+          "date": "2026-07-10",
+          "event": "Foundation stone laid by MP CM Dr. Mohan Yadav; 2-year build started."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-026",
+      "title": "Bengaluru-Kadapa-Vijayawada 6-Lane Greenfield (NH-544G Pkgs 8-14)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Andhra Pradesh",
+      "highway": "NH-544G",
+      "lengthKm": 106.14,
+      "civilCostCr": 3203.75,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Megha Engineering (MEIL Pkgs 8/10/12/14) & Max Infra (Pkg 9)",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE",
+      "tenderId": "NHAI-AP-NH544G-2026",
+      "targetDate": "Ongoing",
+      "lat": 15.255,
+      "lng": 79.485,
+      "updatedAt": "2026-12-01",
+      "notes": "Verified from Dec 1, 2026 NHAI Under Implementation MIS report across 5 contiguous HAM packages (physical % omitted in NHAI PDF).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "event": "Listed active in NHAI Dec 2026 Under Implementation MIS."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-027",
+      "title": "Assam Mala 3.0 State Highways & 37 Bridges Programme",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "Assam PWRD",
+      "state": "Assam",
+      "highway": "State Highway Grid",
+      "lengthKm": 900.0,
+      "civilCostCr": 3200.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple State EPC Packages",
+      "dprConsultant": "Assam PWRD (ARAMS)",
+      "supervisionConsultant": "Assam PWRD",
+      "tenderId": "APWRD-AM3-2026",
+      "targetDate": "Phased",
+      "lat": 26.455,
+      "lng": 92.655,
+      "updatedAt": "2026-03-22",
+      "notes": "Bhoomi Poojan conducted March 2026 covering 900+ km state highways & 37 major bridges.",
+      "history": [
+        {
+          "date": "2026-03-20",
+          "event": "Foundation stone laid for Rs 3,200 Cr Assam Mala 3.0."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-028",
+      "title": "Bagodar-Hazaribagh-Chatra 4-Laning (NH-522) & TN-KL Border-Thondi (NH-85)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Jharkhand / Tamil Nadu",
+      "highway": "NH-522 / NH-85",
+      "lengthKm": 343.0,
+      "civilCostCr": 2950.0,
+      "mode": "TBD",
+      "stage": "DPR_TENDERED",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "Bidding Open: NH-522 closes Jan 20, 2027 (Rs 6.17 Cr); NH-85 closes Dec 11, 2026",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_299873_1",
+      "targetDate": "TBD",
+      "lat": 23.9925,
+      "lng": 85.3637,
+      "updatedAt": "2026-12-08",
+      "notes": "Live Dec 2026 NHAI GePNIC DPR tenders: 118 km NH-522 (Rs 2,950 Cr civil est.) & 225 km NH-85 (2026_NHAI_299391_1, civil cost TBD).",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "event": "NH-522 DPR RFP published (Est. Rs 6.17 Cr, EMD Rs 12.35 Lakh)."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-030",
+      "title": "Pune-Bengaluru 6-Lane Greenfield Expressway & MH Port Connectivity (NH-66)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Karnataka / Maharashtra",
+      "highway": "Pune-BLR / NH-66",
+      "lengthKm": 1251.4,
+      "civilCostCr": 0,
+      "mode": "TBD",
+      "stage": "DPR_UNDERWAY",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "L.N. Malviya (Pune-BLR 745 km); RITES (NH-66 P2) & Chaitanya (NH-66 P3)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "NHAI-BFA-PBLR-NH66",
+      "targetDate": "TBD",
+      "lat": 16.155,
+      "lng": 74.525,
+      "updatedAt": "2026-03-31",
+      "notes": "Verified from March 2026 NHAI Balance for Award report: 745 km Pune-Bengaluru Greenfield + 506.4 km Maharashtra Port Connectivity Master Plan (costs TBD in DPR).",
+      "history": [
+        {
+          "date": "2026-03-31",
+          "event": "Confirmed active DPR consultants in NHAI Balance for Award MIS."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-031",
+      "title": "Agra-Gwalior 6-Lane Greenfield Expressway & Gurgaon-Pataudi-Rewari (NH-352W)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "UP / MP / Haryana",
+      "highway": "Agra-Gwalior / NH-352W",
+      "lengthKm": 134.11,
+      "civilCostCr": 900.0,
+      "mode": "BOT",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "G R Infraprojects (Agra-Gwalior DBFOT 17.17% prem) & IRCON International (NH-352W HAM Rs 900 Cr)",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE",
+      "tenderId": "NHAI-AG-NH352W",
+      "targetDate": "Ongoing",
+      "lat": 26.685,
+      "lng": 78.015,
+      "updatedAt": "2026-12-01",
+      "notes": "Agra-Gwalior 88 km (cost not stated in snippet) + NH-352W 46.11 km (Rs 900 Cr in Dec 1, 2026 NHAI Under Implementation MIS).",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "event": "Active execution confirmed across both NCR-Central India links."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-032",
+      "title": "MP Road Network Master Plan (2027-47), Old NH-48 (MSRDC) & Leh-Chalunka (BRO)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MPRDC",
+      "state": "MP / Maharashtra / Ladakh",
+      "highway": "SH/MDR / NH-48 / Leh",
+      "lengthKm": 508.26,
+      "civilCostCr": 0,
+      "mode": "TBD",
+      "stage": "DPR_TENDERED",
+      "progressPct": null,
+      "contractor": "Pending DPR",
+      "dprConsultant": "Live DPR RFPs: MPRDC (Rs 15.92 Cr, Dec 15), MSRDC Nigdi-Shilphata (Dec 8), BRO Vijayak (Rs 51.77 L)",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_MPRDC_546217_1",
+      "targetDate": "TBD",
+      "lat": 23.2599,
+      "lng": 77.4126,
+      "updatedAt": "2026-12-08",
+      "notes": "Multi-agency state & border DPR pipeline across MPRDC (382.46 km Pkg-H + Master Plan), MSRDC (110.8 km) & BRO Project Vijayak (15 km). Civil costs TBD post-DPR.",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "event": "Active state & border DPR bidding windows verified across GePNIC portals."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-002",
+      "title": "NH-44 Phagwara-Jalandhar Carriageway DBM/BC PQC Overlay & Maintenance",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Punjab",
+      "highway": "NH-44",
+      "lengthKm": 34.37,
+      "civilCostCr": 144.5,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "4 Tech-Qualified (Shri Balaji, Rajinder Infra, M G Contractors, M S Infraengineers)",
+      "dprConsultant": "NHAI RO",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_278375_1",
+      "targetDate": "Financial Eval",
+      "lat": 31.265,
+      "lng": 75.675,
+      "updatedAt": "2026-08-06",
+      "notes": "Km 352.730 to 387.100 DBM/BC PQC overlay in water-prone areas, service roads, routine maintenance & integrated incident management.",
+      "history": [
+        {
+          "date": "2026-08-04",
+          "event": "All 4 bidders cleared technical evaluation for Rs 144.50 Cr overlay package."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-003",
+      "title": "NH-565 Davulapalli-Vaggampalle Strengthening & Major Maintenance (PBMC)",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Andhra Pradesh",
+      "highway": "NH-565",
+      "lengthKm": 138.37,
+      "civilCostCr": 141.26,
+      "mode": "PBMC_STMC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Bids Opened Apr 29, 2026 (EMD Rs 1.41 Cr)",
+      "dprConsultant": "NHAI Tech AP",
+      "supervisionConsultant": "TBD",
+      "tenderId": "NHAI/Tech/AP/NH565/DV/PBMC/2026",
+      "targetDate": "Under Eval",
+      "lat": 15.125,
+      "lng": 79.315,
+      "updatedAt": "2026-04-29",
+      "notes": "138.366 km corridor (Km 154.900 to 293.266) Performance-Based Maintenance Contract tendered March-April 2026.",
+      "history": [
+        {
+          "date": "2026-04-29",
+          "event": "Technical bids opened for Rs 141.26 Cr PBMC package."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-004",
+      "title": "Mumbai Eastern & Western Express Highways Microsurfacing & Resurfacing",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "BMC",
+      "state": "Maharashtra",
+      "highway": "EEH & WEH Mumbai",
+      "lengthKm": 0,
+      "civilCostCr": 135.2,
+      "mode": "PBMC_STMC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Markolines Pavement Technologies Ltd",
+      "dprConsultant": "BMC Roads Dept",
+      "supervisionConsultant": "BMC",
+      "tenderId": "BMC-EEH-WEH-2026",
+      "targetDate": "6 mos (May 2027)",
+      "lat": 19.115,
+      "lng": 72.885,
+      "updatedAt": "2026-11-12",
+      "notes": "Two BMC resurfacing & microsurfacing orders (EEH Rs 63.23 Cr + WEH Rs 71.97 Cr incl. GST), 6-month execution; SEBI Reg-30 disclosure Nov 5/12, 2026.",
+      "history": [
+        {
+          "date": "2026-11-05",
+          "event": "Markolines Pavement Technologies secured Rs 135.20 Cr BMC microsurfacing contracts."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-005",
+      "title": "NH-112 (New NH-25) Bar-Bilara-Jodhpur Routine Maint. & Periodic Renewal (PBMC)",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Rajasthan",
+      "highway": "NH-25 (Old NH-112)",
+      "lengthKm": 109.66,
+      "civilCostCr": 112.22,
+      "mode": "PBMC_STMC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Bids Opened Aug 21, 2026 (L1 Rs 112.22 Cr)",
+      "dprConsultant": "NHAI RAJDIV",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_284484_1",
+      "targetDate": "Awaiting Award",
+      "lat": 26.215,
+      "lng": 73.685,
+      "updatedAt": "2026-08-21",
+      "notes": "Km 0.000 to Km 111.000 (109.655 km design length) PBMC periodic renewal & routine maintenance (EMD Rs 1.12 Cr).",
+      "history": [
+        {
+          "date": "2026-08-21",
+          "event": "Bids opened; L1 recorded at Rs 112.22 Cr."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-006",
+      "title": "Andhra Pradesh Multi-Location 5-Year Highway Patch Repair Operations",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "MoRTH",
+      "state": "Andhra Pradesh",
+      "highway": "State / NH Network",
+      "lengthKm": 0,
+      "civilCostCr": 100.0,
+      "mode": "PBMC_STMC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Markolines Pavement Technologies Ltd (via Trans Metalite India)",
+      "dprConsultant": "N/A",
+      "supervisionConsultant": "Client PMC",
+      "tenderId": "TMI-AP-PATCH-2025",
+      "targetDate": "5-Year Contract",
+      "lat": 16.185,
+      "lng": 80.355,
+      "updatedAt": "2025-08-25",
+      "notes": "5-year operation & production of highway patch repair works across Andhra Pradesh; SEBI exchange filing Aug 25, 2025.",
+      "history": [
+        {
+          "date": "2025-08-25",
+          "event": "LOA worth Rs 100 Cr received by Markolines Pavement Technologies."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-007",
+      "title": "NH-715 (Old NH-37) Kaliabor-Numaligarh Strengthening & O&M",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Assam",
+      "highway": "NH-715 (Old NH-37)",
+      "lengthKm": 87.19,
+      "civilCostCr": 83.06,
+      "mode": "PBMC_STMC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tender (Closes Dec 10, 2026)",
+      "dprConsultant": "NHAI RO-Guwahati",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_297876_1",
+      "targetDate": "Dec 10, 2026 Close",
+      "lat": 26.615,
+      "lng": 93.425,
+      "updatedAt": "2026-11-26",
+      "notes": "Ch. 315.315 to Ch. 402.500 (87.185 km) O&M strengthening along Kaziranga corridor; deadline moved via Corrigendum-1 to Dec 10, 2026.",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "event": "Corrigendum-1 extended bid deadline to Dec 10, 2026."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-008",
+      "title": "NH-37 (New NH-27) Nagaon-Hojai Strengthening & Major Maintenance (PBMC)",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Assam",
+      "highway": "NH-27 (Old NH-37)",
+      "lengthKm": 73.69,
+      "civilCostCr": 66.3,
+      "mode": "PBMC_STMC",
+      "stage": "AWARDED_NOT_STARTED",
+      "progressPct": 0,
+      "contractor": "Prabhu Agarwalla Construction Pvt. Ltd.",
+      "dprConsultant": "NHAI RO-Guwahati",
+      "supervisionConsultant": "NHAI SC",
+      "tenderId": "NHAI-AS-NH37-PBMC",
+      "targetDate": "Awaiting AD",
+      "lat": 26.155,
+      "lng": 92.755,
+      "updatedAt": "2026-12-06",
+      "notes": "Km 205.00 to 278.685 (73.685 km) signed Dec 31, 2024; listed Awarded, Not Appointed in NHAI Data Lake Dec 6, 2026. Adjoining Sonapur-Nagaon PBMC in BFA.",
+      "history": [
+        {
+          "date": "2024-12-31",
+          "event": "PBMC contract signed with Prabhu Agarwalla Construction (Rs 66.30 Cr)."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-009",
+      "title": "NH-16 Ranastalam-Anandapuram Major Maintenance & Road Overlay",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Andhra Pradesh",
+      "highway": "NH-16",
+      "lengthKm": 47.0,
+      "civilCostCr": 56.71,
+      "mode": "PBMC_STMC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Markolines Pavement Technologies Ltd (for Ranastalam Anandapuram Rd Ltd)",
+      "dprConsultant": "Concessionaire SPV",
+      "supervisionConsultant": "NHAI IE",
+      "tenderId": "RARL-NH16-MM-2026",
+      "targetDate": "6 mos (May 2027)",
+      "lat": 18.125,
+      "lng": 83.625,
+      "updatedAt": "2026-11-18",
+      "notes": "47 km major maintenance & overlay work awarded Nov 18, 2026; took Markolines' unexecuted order book to ~Rs 800 Cr.",
+      "history": [
+        {
+          "date": "2026-11-18",
+          "event": "Rs 56.71 Cr major maintenance & overlay contract disclosed under SEBI Reg-30."
+        }
+      ]
+    },
+    {
+      "id": "MM-2026-010",
+      "title": "NH-148N Pkg-29 SMA Overlay (GJ), Chilpi-Kawardha PBMC (CG) & NH-143AG SR (JH)",
+      "assetClass": "MAJOR_MAINTENANCE",
+      "authority": "NHAI",
+      "state": "Gujarat / Chhattisgarh / Jharkhand",
+      "highway": "NH-148N / NH-143AG",
+      "lengthKm": 68.96,
+      "civilCostCr": 117.64,
+      "mode": "PBMC_STMC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live / Financial Opening Stage (Dhruv Consultancy active on NHAI PBMC Supervision)",
+      "dprConsultant": "NHAI / MoRTH ROs",
+      "supervisionConsultant": "Dhruv Consultancy (Rs 5.58 Cr & Rs 8.01 Cr NHAI PBMC SC wins)",
+      "tenderId": "2026_MoRTH_916286_1",
+      "targetDate": "2026-27",
+      "lat": 22.455,
+      "lng": 73.255,
+      "updatedAt": "2026-11-28",
+      "notes": "Aggregates 3 verified maintenance tenders: NH-148N Pkg-29 22.5 km SMA overlay (Rs 46.57 Cr, Nov 28), Chilpi-Kawardha PBMC (Rs 49.68 Cr) & NH-143AG 46.46 km SR (Rs 21.39 Cr).",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "event": "NHAI RO-Gandhinagar invited Rs 46.57 Cr Stone Matrix Asphalt overlay bids on NH-148N."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-001",
+      "title": "Unified NHAI ATMS Software & Pan-India VMS Integration Platform",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "IHMCL",
+      "state": "Delhi / Pan-India",
+      "highway": "One Nation One ITS",
+      "lengthKm": 0,
+      "civilCostCr": 100.0,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "RFP Extended to Dec 21, 2026 (EMD Rs 2.00 Cr)",
+      "dprConsultant": "IHMCL ITS Cell",
+      "supervisionConsultant": "IHMCL",
+      "tenderId": "2026_NHAI_287325_1",
+      "targetDate": "12m Build + 9y O&M",
+      "lat": 28.582,
+      "lng": 77.065,
+      "updatedAt": "2026-12-10",
+      "notes": "Unified ATMS software (Rs 100+ Cr) across NHAI corridors: standardizes VMS command acknowledgement, e-Challan integration, incident SOPs & 72-hr WAN resilience.",
+      "history": [
+        {
+          "date": "2026-08-11",
+          "event": "IHMCL floated RFP IHMCL/Unified NHAI ATMS SW/2026/01; extended via corrigenda to Dec 2026."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-002",
+      "title": "NHAI Multi-Lane Free Flow (MLFF) Gantries, VMS & Standardized Tolling Signage",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "IHMCL",
+      "state": "Gujarat / Haryana / TN / RJ / Delhi",
+      "highway": "NH-48 / NH-44 / UER-II",
+      "lengthKm": 0,
+      "civilCostCr": 0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "ICICI Bank & IHMCL Empaneled MLFF / Signage Integrators",
+      "dprConsultant": "NHAI Policy Circular 17.5.104/2026",
+      "supervisionConsultant": "IHMCL / NHAI PIUs",
+      "tenderId": "NHAI-17.5.104-2026",
+      "targetDate": "Pan-India Rollout",
+      "lat": 21.145,
+      "lng": 72.925,
+      "updatedAt": "2026-11-06",
+      "notes": "Mandatory for all 4L+ upcoming & ongoing NHs: 8/10/12 lanes, dual steel gantries (>=6m clearance), 13.44m direction signs at 6.5m, VMS & ANPR lighting. 7 plazas live by Oct 2026 (+19.84% net revenue).",
+      "history": [
+        {
+          "date": "2026-05-01",
+          "event": "India's first MLFF barrier-less plaza launched at Choryasi (NH-48, Gujarat)."
+        },
+        {
+          "date": "2026-11-06",
+          "event": "NHAI standardized MLFF gantry, signage, VMS & lighting specs nationwide."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-003",
+      "title": "NHAI RO-Jaipur Arthwada Blackspot Overhead Gantries & Solar Foggy-Weather Signage",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "NHAI",
+      "state": "Rajasthan",
+      "highway": "Rajasthan NH Corridor",
+      "lengthKm": 0,
+      "civilCostCr": 21.05,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Open Tender (NHAI RO-Jaipur)",
+      "dprConsultant": "DRSC / NHAI RSA",
+      "supervisionConsultant": "NHAI RO-Jaipur",
+      "tenderId": "2026_NHAI_298879_1",
+      "targetDate": "2026-27",
+      "lat": 26.825,
+      "lng": 75.785,
+      "updatedAt": "2026-11-25",
+      "notes": "DRSC-recommended overhead gantries, retro-reflective Type XI signage & solar foggy-weather safety devices.",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "event": "NHAI RO-Jaipur published Rs 21.05 Cr gantry & road-safety tender."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-004",
+      "title": "PIU-Bikaner e-DAR Hotspots, Overhead Gantries & Solar High Mast Lighting",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "NHAI",
+      "state": "Rajasthan",
+      "highway": "PIU-Bikaner NHs",
+      "lengthKm": 0,
+      "civilCostCr": 5.92,
+      "mode": "ITEM_RATE_GEM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Bids Close Dec 9 / Open Dec 10, 2026 (EMD Rs 12 Lakh)",
+      "dprConsultant": "DRSC / e-DAR",
+      "supervisionConsultant": "NHAI RO-Jaipur",
+      "tenderId": "2026_NHAI_298778_1",
+      "targetDate": "3 Months",
+      "lat": 28.0229,
+      "lng": 73.3119,
+      "updatedAt": "2026-12-06",
+      "notes": "Short-term safety works on e-DAR accident hotspots, additional overhead gantries per DRSC & solar-powered high mast lights.",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "event": "Published by NHAI RO-Jaipur (Ref PIU-Bikaner/2026/23); opening Dec 10, 2026."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-005",
+      "title": "NH-11 (Bikaner-Phalodi) & NH-911 Overhead Gantries, FOBs & Highway Lighting",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "NHAI",
+      "state": "Rajasthan",
+      "highway": "NH-11 / NH-911",
+      "lengthKm": 0,
+      "civilCostCr": 0,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tender (Closes Dec 17, 2026 on eTenders & BIMS)",
+      "dprConsultant": "NHAI RO-Jaipur",
+      "supervisionConsultant": "NHAI RO-Jaipur",
+      "tenderId": "NHAI/11011/4/2026/ROJ/15",
+      "targetDate": "1y Build + 5y O&M",
+      "lat": 27.455,
+      "lng": 72.865,
+      "updatedAt": "2026-11-02",
+      "notes": "Design & construction of FOBs, overhead gantries, highway lighting, NJB & truck lay-byes (estimated value: Refer Docs). Paired with RO-Jaipur RFQ for signage/VMS up to Rs 10 Cr.",
+      "history": [
+        {
+          "date": "2026-11-02",
+          "event": "Published on etenders.gov.in & bims.gov.in; bids due Dec 17, 2026."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-006",
+      "title": "NHIT Western Projects (NWPPL) Corridor ATMS, VMS & 12.5m Solar High Mast Lighting",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "NHIT",
+      "state": "Multi-State (West / Central)",
+      "highway": "NHIT InvIT Corridors",
+      "lengthKm": 0,
+      "civilCostCr": 0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIT Empaneled ATMS / Lighting Vendors",
+      "dprConsultant": "NHIT / NHIPMPL",
+      "supervisionConsultant": "NHIT Technical Team",
+      "tenderId": "NWPPL/ATMS/2025/02",
+      "targetDate": "Active Rollout",
+      "lat": 22.305,
+      "lng": 75.855,
+      "updatedAt": "2026-10-18",
+      "notes": "Full ATMS & Variable Message Sign (VMS) deployment plus 12.5 m solar high-mast lighting CMC rate contract (RFP Sept 29, 2026) & IRC:67 Type XI signage upgrades.",
+      "history": [
+        {
+          "date": "2026-09-29",
+          "event": "NHIT published Solar High Mast Lighting RFP alongside active NWPPL ATMS/VMS rollouts."
+        }
+      ]
+    },
+    {
+      "id": "SGN-2026-007",
+      "title": "UP PWD Moradabad SH-144 Signage (30.1 km) & NHAI Trilingual / QR Signage Mandate",
+      "assetClass": "ROAD_SIGNAGE_ATMS",
+      "authority": "MoRTH",
+      "state": "Uttar Pradesh",
+      "highway": "SH-144 / NH Network",
+      "lengthKm": 30.1,
+      "civilCostCr": 4.25,
+      "mode": "ITEM_RATE_GEM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "UP PWD Bids Closed Nov 12-13, 2026 (NHAI Signage Empaneled Agencies)",
+      "dprConsultant": "IRC:67-2022 / NHAI 12.38, 12.40 & 12.44/2025",
+      "supervisionConsultant": "UP PWD / NHAI PIUs",
+      "tenderId": "up:2026_CEMBD_1203668_1",
+      "targetDate": "2026-27",
+      "lat": 28.8386,
+      "lng": 78.7733,
+      "updatedAt": "2026-11-13",
+      "notes": "Combines SH-144 Rampur road signage (Rs 3.25 Cr) + Moradabad 3-yr outdoor-tested retro-reflective signage (Rs 1.00 Cr) reflecting IRC:67 Type XI & NHAI QR/trilingual standards.",
+      "history": [
+        {
+          "date": "2026-11-12",
+          "event": "Bids closed for UP PWD Moradabad Zone retro-reflective signage packages."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-001",
+      "title": "NH-12 Permanent Rectification of 20 MoRTH Blackspots (Barajaguli-Baharampore)",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "NHAI",
+      "state": "West Bengal",
+      "highway": "NH-12 (Old NH-34)",
+      "lengthKm": 128.35,
+      "civilCostCr": 590.79,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tender (Closes Jan 11, 2027; EMD Rs 5.91 Cr)",
+      "dprConsultant": "NHAI PIU-Krishnagar",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_299138_1",
+      "targetDate": "730 Days",
+      "lat": 23.625,
+      "lng": 88.455,
+      "updatedAt": "2026-11-27",
+      "notes": "Km 60.500 to 188.850 across Nadia & Murshidabad: VUPs, LVUPs, SVUPs, FOBs & full road-safety furniture package.",
+      "history": [
+        {
+          "date": "2026-11-26",
+          "event": "Published on etenders.gov.in (Ref WBDIV 20013/40/2026); closes Jan 11, 2027."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-002",
+      "title": "NH-75 MoRTH Blackspot Rectification via Grade Separators & Safety Furniture",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "NHAI",
+      "state": "Karnataka",
+      "highway": "NH-75",
+      "lengthKm": 85.51,
+      "civilCostCr": 565.14,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tender (Closes Jan 23, 2027; EMD Rs 5.65 Cr)",
+      "dprConsultant": "NHAI HQ",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_300343_1",
+      "targetDate": "Jan 23, 2027 Close",
+      "lat": 12.925,
+      "lng": 75.885,
+      "updatedAt": "2026-12-10",
+      "notes": "Km 216.912 to Km 302.420 under NH(O) EPC mode rectifying MoRTH-identified accident blackspots.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "event": "NHAI published Rs 565.14 Cr blackspot rectification tender closing Jan 23, 2027."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-003",
+      "title": "NH-33 (New NH-20) Chutupallu & Charahi Ghati Blackspot Rectification",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "NHAI",
+      "state": "Jharkhand",
+      "highway": "NH-20 (Old NH-33)",
+      "lengthKm": 6.0,
+      "civilCostCr": 140.81,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tender (Closes Dec 23, 2026; EMD Rs 1.41 Cr)",
+      "dprConsultant": "NHAI HQ / RO-Ranchi",
+      "supervisionConsultant": "TBD",
+      "tenderId": "NHAI/11012/JH/2026/E298353",
+      "targetDate": "Dec 23, 2026 Close",
+      "lat": 23.515,
+      "lng": 85.465,
+      "updatedAt": "2026-11-23",
+      "notes": "High-fatality ghat blackspot rectification Ch 92.885-97.920 & Ch 51.540-52.500 under NH(O) EPC.",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "event": "Revised submission deadline set to Dec 23, 2026 (opening Dec 24)."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-004",
+      "title": "NH-130 Bilaspur-Pathrapali Blackspot Rectification Packages (05 + 02 Spots)",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "NHAI",
+      "state": "Chhattisgarh",
+      "highway": "NH-130 (Old NH-111)",
+      "lengthKm": 53.3,
+      "civilCostCr": 168.84,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Bids Closed (Oct-Dec 7, 2026)",
+      "dprConsultant": "NHAI RO-Raipur",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_295542_1",
+      "targetDate": "Under Eval",
+      "lat": 22.255,
+      "lng": 82.165,
+      "updatedAt": "2026-12-07",
+      "notes": "Combines 05 MoRTH blackspots on NH-130 (Rs 124.03 Cr) + 02 long-term blackspots (Rs 44.81 Cr, closed Dec 7, 2026).",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "event": "Bids closed for Rs 44.81 Cr Bilaspur-Pathrapali blackspot package."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-005",
+      "title": "MPRDC & MP PWD Ghat-Section Single Roller Crash Barriers & Road Safety (5 Pkgs)",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "MPRDC",
+      "state": "Madhya Pradesh",
+      "highway": "SH-41A / SH-65 / SH-38 / Ghat Rds",
+      "lengthKm": 0,
+      "civilCostCr": 47.04,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "MPRDC / MP PWD Road Safety Contractors",
+      "dprConsultant": "MPRDC Safety Wing",
+      "supervisionConsultant": "MPRDC",
+      "tenderId": "MPRDC-RCB-2026",
+      "targetDate": "365 Days",
+      "lat": 22.585,
+      "lng": 78.155,
+      "updatedAt": "2026-08-10",
+      "notes": "5 verified MP roller crash barrier tenders: Narmadapuram PWD (Rs 15.84 Cr), SH-41A Gairatganj-Matkuli (Rs 8.38 Cr), Matkuli-Pachmarhi (Rs 8.24 Cr), SH-65/38/39 (Rs 7.83 Cr) & Seoni-Amarkantak ghat (Rs 6.75 Cr).",
+      "history": [
+        {
+          "date": "2026-08-10",
+          "event": "Narmadapuram Rs 15.84 Cr rolling barrier package closed following 4 MPRDC ghat calls."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-006",
+      "title": "NH-38 Villupuram (TN910) & TN-03-269 Permanent Blackspot Safety Works",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "NHAI",
+      "state": "Tamil Nadu",
+      "highway": "NH-38 (Old NH-45)",
+      "lengthKm": 0,
+      "civilCostCr": 69.95,
+      "mode": "EPC",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Live Tenders (Close Dec 14 & Dec 21, 2026)",
+      "dprConsultant": "NHAI RO-Chennai",
+      "supervisionConsultant": "TBD",
+      "tenderId": "2026_NHAI_298736_1",
+      "targetDate": "Dec 14-21 Close",
+      "lat": 11.9401,
+      "lng": 79.4861,
+      "updatedAt": "2026-11-23",
+      "notes": "TN910 Bharathi Nagar LVUP + safety furniture (Rs 20.00 Cr, closes Dec 21) & TN-03-269 VUP blackspot (Rs 49.95 Cr, closes Dec 14).",
+      "history": [
+        {
+          "date": "2026-11-23",
+          "event": "Published by NHAI RO-Chennai (Ref NHAI/ROC/BS/2026-27/289)."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-007",
+      "title": "HP Pathankot-Chamba MBCB (172 km), Kerala Road Furniture & NH-347BG MBCB",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "MoRTH",
+      "state": "Himachal Pradesh / Kerala / MP",
+      "highway": "Chamba NH / NH-347BG",
+      "lengthKm": 230.0,
+      "civilCostCr": 61.23,
+      "mode": "ITEM_RATE_GEM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "MBCB & Road Safety Contractors (EN 1317 / IRC:119 Compliant)",
+      "dprConsultant": "MoRTH / Kerala PWD / NHAI",
+      "supervisionConsultant": "State NH / PIU",
+      "tenderId": "MORTH-MBCB-2026",
+      "targetDate": "2026-27",
+      "lat": 32.5534,
+      "lng": 76.1258,
+      "updatedAt": "2026-11-19",
+      "notes": "Pathankot-Chamba-Bharmour 172 km MBCB & safety items (Rs 24.95 Cr, closed Nov 19), Kerala Udumbanchola crash barriers/studs/thermoplastic (Rs 24.70 Cr) & NH-347BG/753L 58 km MBCB (Rs 11.58 Cr).",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "event": "Closed Rs 24.95 Cr Himachal MBCB & road-safety tender (#58281786)."
+        }
+      ]
+    },
+    {
+      "id": "RFN-2026-008",
+      "title": "J&K Thermoplastic Marking, NH-20 Odisha Safety, Noida/UP Thermoplastic & NHIT MBCB",
+      "assetClass": "ROAD_FURNITURE_SAFETY",
+      "authority": "MoRTH",
+      "state": "J&K / Odisha / UP",
+      "highway": "NH-20 / SH-141 / Noida",
+      "lengthKm": 0,
+      "civilCostCr": 27.1,
+      "mode": "ITEM_RATE_GEM",
+      "stage": "CIVIL_TENDERED",
+      "progressPct": null,
+      "contractor": "Active Bids (incl. Automark Industries & NHIT NWPPL MBCB Vendors)",
+      "dprConsultant": "MoRTH / NHAI / NHIT",
+      "supervisionConsultant": "RO-Odisha / State PWDs",
+      "tenderId": "2026_NHAI_297351_1",
+      "targetDate": "Nov-Dec 2026",
+      "lat": 21.555,
+      "lng": 85.625,
+      "updatedAt": "2026-12-09",
+      "notes": "Aggregates J&K DLC + thermoplastic marking (Rs 21.54 Cr, Dec 9), UP blackspot thermoplastic (Rs 3.70 Cr), Noida Sec 115-116 (Rs 1.66 Cr), SH-141 Kasganj (Rs 0.20 Cr), NH-20 Panikoili-Rimuli safety & NHIT NWPPL MBCB fixing.",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "event": "Closed J&K Rs 21.54 Cr & Noida/UP thermoplastic road-marking & safety tenders."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-033",
+      "title": "Amritsar-Jamnagar Economic Corridor (EC-3, Under-Construction Balance Stretches)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Punjab / Haryana / Rajasthan / Gujarat",
+      "highway": "NH-754A / EC-3",
+      "lengthKm": 607.0,
+      "civilCostCr": 25000.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI EPC / HAM Contractors",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI AEs / IEs",
+      "tenderId": "NHAI-EC3-AMR-JAM",
+      "targetDate": "Ongoing",
+      "lat": 27.95,
+      "lng": 73.2,
+      "updatedAt": "2026-12-20",
+      "notes": "1,256.95 km total corridor (~650 km operational); ~607 km balance stretches under construction across Punjab, Haryana, Rajasthan & Gujarat.",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "event": "Active execution tracked on remaining EC-3 packages."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-034",
+      "title": "Chittoor-Thatchur 6-Lane Greenfield Expressway",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Andhra Pradesh / Tamil Nadu",
+      "highway": "Chittoor-Thatchur Exp",
+      "lengthKm": 117.0,
+      "civilCostCr": 0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI HAM Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE",
+      "tenderId": "NHAI-APTN-CT-EXP",
+      "targetDate": "Ongoing",
+      "lat": 13.3,
+      "lng": 79.68,
+      "updatedAt": "2026-12-20",
+      "notes": "117 km 6-lane greenfield corridor connecting Chittoor (AP) to Thatchur near Chennai (TN).",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "event": "Active construction across AP & TN packages."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-035",
+      "title": "Peren-Dimapur 2-Laning with Hard Shoulder (NH-129A, Pkgs 1A–5)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Nagaland",
+      "highway": "NH-129A",
+      "lengthKm": 66.95,
+      "civilCostCr": 887.73,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIDCL EPC Contractors (incl. Pkg-5 Balance Work awarded Mar 2026)",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Kohima",
+      "tenderId": "NHIDCL-NL-NH129A",
+      "targetDate": "Ongoing",
+      "lat": 25.69,
+      "lng": 93.74,
+      "updatedAt": "2026-12-20",
+      "notes": "Multiple active EPC packages (Pkgs 1A, 2, 3, 4 & 5 balance work) under NH(O)-TSP on NH-129A in Nagaland.",
+      "history": [
+        {
+          "date": "2026-03-30",
+          "event": "Balance work for Pkg-5 (17 km, Rs 207.33 Cr) progressed under NHIDCL."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-036",
+      "title": "Kohima-Bypass Road & Akegwo-Avangkhu Section (NH-02 / NH-29 / NH-202K)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Nagaland",
+      "highway": "NH-02 / NH-29 / NH-202K",
+      "lengthKm": 93.97,
+      "civilCostCr": 1419.52,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIDCL EPC Contractors",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Kohima",
+      "tenderId": "NHIDCL-NL-KOHIMA-202K",
+      "targetDate": "Ongoing",
+      "lat": 25.67,
+      "lng": 94.11,
+      "updatedAt": "2026-12-20",
+      "notes": "Includes Kohima Bypass Pkg-2 (incl. 500m tunnel, Rs 277.44 Cr), Pkg-4 (Rs 202.36 Cr), and Akegwo-Avangkhu NH-202K Pkgs II & III (72.02 km, Rs 939.72 Cr).",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "event": "Tracked active under NHIDCL SARDP-NE & NH(O)-NE programs."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-037",
+      "title": "Alternative Highway to Gangtok via Bagrakot-Rhenock-Rorathang (NH-717A)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Sikkim / West Bengal",
+      "highway": "NH-717A",
+      "lengthKm": 0,
+      "civilCostCr": 0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIDCL EPC Contractors",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Gangtok",
+      "tenderId": "NHIDCL-SK-NH717A",
+      "targetDate": "Ongoing",
+      "lat": 27.18,
+      "lng": 88.61,
+      "updatedAt": "2026-12-20",
+      "notes": "Strategic all-weather alternative highway connecting Bagrakot (WB) to Gangtok (Sikkim) executed by NHIDCL.",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "event": "Tracked ongoing in NHIDCL 2026 status reports."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-038",
+      "title": "Manipur National Highway Corridors — Ongoing NHIDCL Portfolio (23 Works)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Manipur",
+      "highway": "NH-37 / NH-102 / NH-202",
+      "lengthKm": 519.0,
+      "civilCostCr": 8002.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHIDCL EPC Contractors",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Imphal",
+      "tenderId": "NHIDCL-MN-PORTFOLIO-2026",
+      "targetDate": "Ongoing",
+      "lat": 24.81,
+      "lng": 93.94,
+      "updatedAt": "2026-12-20",
+      "notes": "NHIDCL Aug 31, 2026 data lake confirms 23 ongoing road works totaling 519 km and Rs 8,002 Cr across Manipur.",
+      "history": [
+        {
+          "date": "2026-08-31",
+          "event": "Verified 23 ongoing projects (519 km, Rs 8,002 Cr) in NHIDCL summary."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-039",
+      "title": "Assam Ongoing NHIDCL Road & Highway Works Portfolio (31 Works)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Assam",
+      "highway": "NH-37 / NH-715 / NH-15",
+      "lengthKm": 609.0,
+      "civilCostCr": 29077.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHIDCL EPC Contractors",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Guwahati",
+      "tenderId": "NHIDCL-AS-PORTFOLIO-2026",
+      "targetDate": "Ongoing",
+      "lat": 26.2,
+      "lng": 92.94,
+      "updatedAt": "2026-12-20",
+      "notes": "NHIDCL Aug 31, 2026 summary records 31 ongoing works totaling 609 km and Rs 29,077 Cr in Assam.",
+      "history": [
+        {
+          "date": "2026-08-31",
+          "event": "Verified 31 ongoing projects (609 km, Rs 29,077 Cr) in NHIDCL summary."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-040",
+      "title": "Arunachal Pradesh Ongoing NHIDCL Highway Portfolio (10 Works)",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Arunachal Pradesh",
+      "highway": "NH-415 / NH-513 / NH-913",
+      "lengthKm": 414.0,
+      "civilCostCr": 7514.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHIDCL EPC Contractors",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Itanagar",
+      "tenderId": "NHIDCL-AR-PORTFOLIO-2026",
+      "targetDate": "Ongoing",
+      "lat": 28.08,
+      "lng": 94.72,
+      "updatedAt": "2026-12-20",
+      "notes": "NHIDCL Aug 31, 2026 summary records 10 ongoing highway works totaling 414 km and Rs 7,514 Cr in Arunachal Pradesh.",
+      "history": [
+        {
+          "date": "2026-08-31",
+          "event": "Verified 10 ongoing projects (414 km, Rs 7,514 Cr) in NHIDCL summary."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-041",
+      "title": "Mizoram National Highway Upgradation & Border Connectivity Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Mizoram",
+      "highway": "NH-54 / NH-306 / NH-6",
+      "lengthKm": 0,
+      "civilCostCr": 1507.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIDCL / MoRTH EPC Contractors",
+      "dprConsultant": "NHIDCL / MoRTH",
+      "supervisionConsultant": "NHIDCL RO-Aizawl",
+      "tenderId": "MORTH-MZ-ONGOING-2026",
+      "targetDate": "Ongoing",
+      "lat": 23.16,
+      "lng": 92.94,
+      "updatedAt": "2026-12-20",
+      "notes": "Active NH upgradation & border-area road works in Mizoram (FY 2025-26 MoRTH expenditure Rs 1,507 Cr; 127 km border area NH awarded).",
+      "history": [
+        {
+          "date": "2026-07-29",
+          "event": "MoRTH PIB data confirmed ongoing border & aspirational district NH works in Mizoram."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-042",
+      "title": "Tripura National Highway & Border Connectivity Upgradation",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Tripura",
+      "highway": "NH-08 / NH-208 / NH-108A",
+      "lengthKm": 118.0,
+      "civilCostCr": 771.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIDCL / MoRTH EPC Contractors",
+      "dprConsultant": "NHIDCL / MoRTH",
+      "supervisionConsultant": "NHIDCL RO-Agartala",
+      "tenderId": "MORTH-TR-ONGOING-2026",
+      "targetDate": "Ongoing",
+      "lat": 23.94,
+      "lng": 91.99,
+      "updatedAt": "2026-12-20",
+      "notes": "Balance border-area NH construction (162 km awarded, 44 km built) tracked ongoing in Tripura (FY 2025-26 MoRTH outlay Rs 771 Cr).",
+      "history": [
+        {
+          "date": "2026-07-29",
+          "event": "MoRTH PIB data confirmed active border NH development in Tripura."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-043",
+      "title": "Goa National Highway Widening, Coastal & Port Connectivity Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MoRTH",
+      "state": "Goa",
+      "highway": "NH-66 / NH-748",
+      "lengthKm": 0,
+      "civilCostCr": 703.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "MoRTH / Goa PWD NH Contractors",
+      "dprConsultant": "MoRTH / Goa PWD",
+      "supervisionConsultant": "MoRTH RO / GSIDC",
+      "tenderId": "MORTH-GA-ONGOING-2026",
+      "targetDate": "Ongoing",
+      "lat": 15.49,
+      "lng": 73.83,
+      "updatedAt": "2026-12-20",
+      "notes": "Ongoing NH development & maintenance works in Goa (FY 2025-26 MoRTH expenditure Rs 703 Cr).",
+      "history": [
+        {
+          "date": "2026-07-29",
+          "event": "MoRTH PIB expenditure table confirms active FY 2025-26 NH works in Goa."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-044",
+      "title": "Chhattisgarh Ongoing High-Speed Corridors & Greenfield Expressways",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Chhattisgarh",
+      "highway": "NH-130CD / NH-53 / NH-30",
+      "lengthKm": 303.0,
+      "civilCostCr": 3682.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-CG-2026",
+      "targetDate": "Ongoing",
+      "lat": 21.28,
+      "lng": 81.87,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 303 km of high-speed corridors/greenfield expressways under construction in Chhattisgarh.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 303 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-045",
+      "title": "Punjab Ongoing Greenfield Expressways & High-Speed Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Punjab",
+      "highway": "NE-5 / EC-3 / NH-44",
+      "lengthKm": 774.0,
+      "civilCostCr": 7291.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-PB-2026",
+      "targetDate": "Ongoing",
+      "lat": 30.9,
+      "lng": 75.85,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 774 km of high-speed corridors/greenfield expressways under construction in Punjab (largest ongoing length among states).",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 774 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-046",
+      "title": "Bihar Ongoing Greenfield Expressways & High-Speed Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Bihar",
+      "highway": "NH-319B / NE-9 / NH-119D",
+      "lengthKm": 589.0,
+      "civilCostCr": 9962.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-BR-2026",
+      "targetDate": "Ongoing",
+      "lat": 25.4,
+      "lng": 85.14,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 589 km of high-speed corridors/greenfield expressways under construction in Bihar.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 589 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-047",
+      "title": "Telangana Ongoing Greenfield Expressways & High-Speed Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Telangana",
+      "highway": "NH-365BG / NH-163G / NH-65",
+      "lengthKm": 445.0,
+      "civilCostCr": 6765.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-TS-2026",
+      "targetDate": "Ongoing",
+      "lat": 17.85,
+      "lng": 79.1,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 445 km of high-speed corridors/greenfield expressways under construction in Telangana.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 445 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-048",
+      "title": "Jharkhand Ongoing Greenfield Expressways & High-Speed Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Jharkhand",
+      "highway": "NH-319B / NH-20 / NH-75",
+      "lengthKm": 235.0,
+      "civilCostCr": 4127.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-JH-2026",
+      "targetDate": "Ongoing",
+      "lat": 23.61,
+      "lng": 85.28,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 235 km of high-speed corridors/greenfield expressways under construction in Jharkhand.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 235 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-049",
+      "title": "Odisha Ongoing High-Speed Corridors & Greenfield Expressways",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Odisha",
+      "highway": "NH-130CD / NH-316A / NH-55",
+      "lengthKm": 147.0,
+      "civilCostCr": 5862.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI EPC / HAM Contractors",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-OD-2026",
+      "targetDate": "Ongoing",
+      "lat": 20.95,
+      "lng": 85.1,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 147 km of high-speed corridors/greenfield expressways under construction in Odisha.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 147 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-050",
+      "title": "Kerala NH-66 Widening & High-Speed Coastal Highway Development",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Kerala",
+      "highway": "NH-66",
+      "lengthKm": 0,
+      "civilCostCr": 4056.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI / KRFB",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "MORTH-KL-NH66-2026",
+      "targetDate": "Ongoing",
+      "lat": 10.16,
+      "lng": 76.64,
+      "updatedAt": "2026-12-20",
+      "notes": "Ongoing NH-66 6-laning & state NH execution in Kerala (FY 2025-26 MoRTH expenditure Rs 4,056 Cr).",
+      "history": [
+        {
+          "date": "2026-07-29",
+          "event": "Verified active FY 2025-26 MoRTH outlay of Rs 4,056 Cr in Kerala."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-051",
+      "title": "Himachal Pradesh Ongoing High-Speed Corridors & Border NH Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Himachal Pradesh",
+      "highway": "NH-05 / NH-03 / NH-154",
+      "lengthKm": 75.0,
+      "civilCostCr": 3818.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI / HPRIDC / MoRTH Contractors",
+      "dprConsultant": "NHAI / MoRTH",
+      "supervisionConsultant": "NHAI AE / HPRIDC",
+      "tenderId": "PIB-2287761-HP-2026",
+      "targetDate": "Ongoing",
+      "lat": 31.1,
+      "lng": 77.17,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 75 km of high-speed corridors under construction in Himachal Pradesh alongside 157 km awarded border NHs.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 75 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-052",
+      "title": "Uttarakhand Ongoing High-Speed Corridors & Border Area NH Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "MoRTH",
+      "state": "Uttarakhand",
+      "highway": "NH-307 / NH-07 / NH-109",
+      "lengthKm": 33.0,
+      "civilCostCr": 3716.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI / MoRTH / BRO Contractors",
+      "dprConsultant": "NHAI / MoRTH",
+      "supervisionConsultant": "MoRTH RO / NHAI AE",
+      "tenderId": "PIB-2287761-UK-2026",
+      "targetDate": "Ongoing",
+      "lat": 30.07,
+      "lng": 79.02,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB reports 33 km under construction in high-speed corridors plus ongoing border-area NH works (266 km awarded, 69 km constructed).",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified active corridor & border NH execution in Uttarakhand."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-053",
+      "title": "West Bengal Ongoing Greenfield Expressways & High-Speed Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "West Bengal",
+      "highway": "NH-319B / NH-12 / NH-16",
+      "lengthKm": 242.0,
+      "civilCostCr": 4807.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-WB-2026",
+      "targetDate": "Ongoing",
+      "lat": 22.99,
+      "lng": 87.85,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 242 km of high-speed corridors/greenfield expressways under construction in West Bengal.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 242 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-054",
+      "title": "Tamil Nadu Ongoing High-Speed Corridors, Tiruvarur Bypass & Cuddalore Port Link",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Tamil Nadu",
+      "highway": "NE-7 / NH-45A / Tiruvarur Bypass",
+      "lengthKm": 215.0,
+      "civilCostCr": 8393.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "NHAI-TN-AWARD-2026",
+      "targetDate": "Ongoing",
+      "lat": 10.77,
+      "lng": 79.64,
+      "updatedAt": "2026-12-20",
+      "notes": "200 km high-speed corridors under construction (PIB July 2026) plus NHAI FY 2026-27 Award Plan items including Tiruvarur bypass (15 km, Rs 1,531 Cr HAM) & Cuddalore port link to NH-45A.",
+      "history": [
+        {
+          "date": "2026-08-02",
+          "event": "Tiruvarur bypass & Cuddalore port connectivity listed in NHAI FY 2026-27 Award Plan."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-055",
+      "title": "Rajasthan Chittorgarh Bypass (FY 2026-27 Award Plan) & High-Speed Corridors",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Rajasthan",
+      "highway": "NH-48 / NH-27 / EC-3",
+      "lengthKm": 156.0,
+      "civilCostCr": 4890.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI EPC / HAM Contractors",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI AE / IE",
+      "tenderId": "NHAI-RJ-CHITTOR-2026",
+      "targetDate": "Ongoing",
+      "lat": 24.89,
+      "lng": 74.63,
+      "updatedAt": "2026-12-20",
+      "notes": "148 km high-speed corridors under construction (PIB July 2026) plus 8 km Chittorgarh bypass (Rs 471 Cr EPC) in NHAI FY 2026-27 Award Plan.",
+      "history": [
+        {
+          "date": "2026-08-02",
+          "event": "Chittorgarh bypass (8 km, Rs 471 Cr EPC) listed in NHAI FY 2026-27 Award Plan."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-056",
+      "title": "Haryana Ongoing High-Speed Corridors & National Highway Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Haryana",
+      "highway": "NH-44 / NH-152D / NH-352W",
+      "lengthKm": 223.0,
+      "civilCostCr": 3327.0,
+      "mode": "HAM",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "Multiple NHAI HAM / EPC Concessionaires",
+      "dprConsultant": "NHAI",
+      "supervisionConsultant": "NHAI IE / AE",
+      "tenderId": "PIB-2287761-HR-2026",
+      "targetDate": "Ongoing",
+      "lat": 29.06,
+      "lng": 76.09,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) reports 223 km of high-speed corridors/greenfield expressways under construction in Haryana.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 223 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-057",
+      "title": "Puducherry, DNH & Daman and Diu Ongoing NH High-Speed Connector Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Puducherry / Dadra & Nagar Haveli / Daman & Diu",
+      "highway": "NH-45A / NH-848A",
+      "lengthKm": 7.0,
+      "civilCostCr": 138.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI / MoRTH UT EPC Contractors",
+      "dprConsultant": "NHAI / MoRTH",
+      "supervisionConsultant": "NHAI PIU",
+      "tenderId": "PIB-2287761-UTS-2026",
+      "targetDate": "Ongoing",
+      "lat": 11.94,
+      "lng": 79.81,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB (July 22, 2026) tracks 6 km under construction in DNH & Daman & Diu and 1 km in Puducherry.",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified active UT high-speed corridor stretches in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-058",
+      "title": "Meghalaya Ongoing NH Widening & Border Road Connectivity Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHIDCL",
+      "state": "Meghalaya",
+      "highway": "NH-06 / NH-127B / NH-206",
+      "lengthKm": 106.0,
+      "civilCostCr": 1477.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHIDCL / MoRTH EPC Contractors",
+      "dprConsultant": "NHIDCL",
+      "supervisionConsultant": "NHIDCL RO-Shillong",
+      "tenderId": "MORTH-ML-ONGOING-2026",
+      "targetDate": "Ongoing",
+      "lat": 25.47,
+      "lng": 91.37,
+      "updatedAt": "2026-12-20",
+      "notes": "Ongoing NH & border-area road development in Meghalaya (FY 2025-26 MoRTH expenditure Rs 1,477 Cr; 106 km border NH awarded).",
+      "history": [
+        {
+          "date": "2026-07-29",
+          "event": "MoRTH PIB data confirmed ongoing border & NH development in Meghalaya."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-059",
+      "title": "Jammu & Kashmir Ongoing High-Speed Corridors & Border NH Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "NHAI",
+      "state": "Jammu & Kashmir",
+      "highway": "NH-44 / NH-244 / NH-701",
+      "lengthKm": 137.0,
+      "civilCostCr": 7999.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "NHAI / NHIDCL / BRO Contractors",
+      "dprConsultant": "NHAI / NHIDCL",
+      "supervisionConsultant": "NHAI AE / NHIDCL",
+      "tenderId": "PIB-2287761-JK-2026",
+      "targetDate": "Ongoing",
+      "lat": 33.27,
+      "lng": 75.34,
+      "updatedAt": "2026-12-20",
+      "notes": "MoRTH PIB reports 137 km of high-speed corridors under construction plus ongoing border-area NH works in J&K (FY 2025-26 outlay Rs 7,999 Cr).",
+      "history": [
+        {
+          "date": "2026-07-22",
+          "event": "Verified 137 km under construction in MoRTH PIB Release 2287761."
+        }
+      ]
+    },
+    {
+      "id": "RD-2026-060",
+      "title": "Ladakh Border Area NH Upgradation & High-Altitude Road Works",
+      "assetClass": "ROAD_EXPRESSWAY",
+      "authority": "BRO",
+      "state": "Ladakh",
+      "highway": "NH-01 / NH-03 / NH-301",
+      "lengthKm": 27.0,
+      "civilCostCr": 333.0,
+      "mode": "EPC",
+      "stage": "UNDER_CONSTRUCTION",
+      "progressPct": null,
+      "contractor": "BRO / NHIDCL Contractors",
+      "dprConsultant": "BRO / NHIDCL",
+      "supervisionConsultant": "BRO Project Himank / Vijayak",
+      "tenderId": "MORTH-LA-ONGOING-2026",
+      "targetDate": "Ongoing",
+      "lat": 34.15,
+      "lng": 77.58,
+      "updatedAt": "2026-12-20",
+      "notes": "Ongoing strategic high-altitude NH works in Ladakh (FY 2025-26 MoRTH expenditure Rs 333 Cr; 27 km border NH awarded).",
+      "history": [
+        {
+          "date": "2026-07-29",
+          "event": "Verified active border NH works in Ladakh from MoRTH PIB data."
+        }
+      ]
+    }
+  ]
+}
